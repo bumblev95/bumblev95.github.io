@@ -2,8 +2,17 @@
   "game": "archeage-chronicles",
   "appid": 3218230,
   "source": "Steam ISteamNews/GetNewsForApp/v2 · publisher announcements only",
-  "last_post_at": "2026-11-26T06:00:30Z",
+  "last_post_at": "2026-11-30T08:25:59Z",
   "items": [
+    {
+      "id": "1850460852998076",
+      "title": "Machine Translation Coming for Ukrainian, Russian, and German",
+      "published_at": "2026-11-30T08:25:59Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998076",
+      "excerpt": "Hello, Pioneers.We will be adding machine translation for Ukrainian, Russian, and German.These are not official translations, but we hope they help more players enjoy ArcheAge…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
     {
       "id": "1850460852984142",
       "title": "[Ham’s Letter] On Recent Balance Changes and Upcoming Updates",
