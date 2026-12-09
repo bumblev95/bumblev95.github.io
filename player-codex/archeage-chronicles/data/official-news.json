@@ -2,8 +2,17 @@
   "game": "archeage-chronicles",
   "appid": 3218230,
   "source": "Steam ISteamNews/GetNewsForApp/v2 · publisher announcements only",
-  "last_post_at": "2026-12-07T07:30:06Z",
+  "last_post_at": "2026-12-09T12:08:25Z",
   "items": [
+    {
+      "id": "1851729137110112",
+      "title": "December 10 First Major Update Announcement",
+      "published_at": "2026-12-09T12:08:25Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110112",
+      "excerpt": "Hello, Pioneers. Maintenance for the first major update of Early Access is scheduled for Thursday, December 10, from 07:00 to 09:00 UTC (16:00–18:00 KST).The path to the Gylden Throne…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
     {
       "id": "1851095567586390",
       "title": "[Notice] Account Sanction Notice for Terms of Service Violation",
