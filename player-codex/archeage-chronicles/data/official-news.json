@@ -2,14 +2,32 @@
   "game": "archeage-chronicles",
   "appid": 3218230,
   "source": "Steam ISteamNews/GetNewsForApp/v2 · publisher announcements only",
-  "last_post_at": "2026-12-09T12:08:25Z",
+  "last_post_at": "2026-12-10T09:14:55Z",
   "items": [
+    {
+      "id": "1851729137113704",
+      "title": "December 10 Update Patch Notes",
+      "published_at": "2026-12-10T09:14:55Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113704",
+      "excerpt": "Hello, Pioneers.You can find the maintenance patch notes for this maintenance below.■ UpdatesRaids / MonstersThe Karshid, Tyrant of the Ruins raid has been added to the Gylden…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
+    {
+      "id": "1851729137112907",
+      "title": "Privacy Policy Update Notice",
+      "published_at": "2026-12-10T04:00:14Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137112907",
+      "excerpt": "XLGAMES, Inc. will update the ArcheAge Chronicles Privacy Policy as described below. The updated Privacy Policy will take effect on December 17, 2026.Summary of Changes• Section 2…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
     {
       "id": "1851729137110112",
       "title": "December 10 First Major Update Announcement",
       "published_at": "2026-12-09T12:08:25Z",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110112",
-      "excerpt": "Hello, Pioneers. Maintenance for the first major update of Early Access is scheduled for Thursday, December 10, from 07:00 to 09:00 UTC (16:00–18:00 KST).The path to the Gylden Throne…",
+      "excerpt": "Hello, Pioneers. Maintenance for the first major update of Early Access is scheduled for Thursday, December 10, from 07:00 to 09:00 10:00 UTC (16:00–18:00 19:00 KST).We will reopen the…",
       "source": "Steam · official publisher announcements",
       "review_status": "official_source_not_gameplay_verified"
     },
