@@ -2,14 +2,23 @@
   "game": "archeage-chronicles",
   "appid": 3218230,
   "source": "Steam ISteamNews/GetNewsForApp/v2 · publisher announcements only",
-  "last_post_at": "2026-12-10T09:14:55Z",
+  "last_post_at": "2026-12-10T10:32:39Z",
   "items": [
+    {
+      "id": "1851729137113984",
+      "title": "[Event] Be the First to Defeat Karshid on Your Server!",
+      "published_at": "2026-12-10T10:32:39Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113984",
+      "excerpt": "Hello, Pioneers.With the December 10 update, Karshid, Tyrant of the Ruins, emerges and darkens the skies over the Lunar Halo Plains.The Pioneers who defeat Karshid first on each server…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
     {
       "id": "1851729137113704",
       "title": "December 10 Update Patch Notes",
       "published_at": "2026-12-10T09:14:55Z",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113704",
-      "excerpt": "Hello, Pioneers.You can find the maintenance patch notes for this maintenance below.■ UpdatesRaids / MonstersThe Karshid, Tyrant of the Ruins raid has been added to the Gylden…",
+      "excerpt": "Hello, Pioneers.Maintenance has been completed, and the game is now available again.Please update the game through your Steam Library before launching it.※ If the update button does…",
       "source": "Steam · official publisher announcements",
       "review_status": "official_source_not_gameplay_verified"
     },
