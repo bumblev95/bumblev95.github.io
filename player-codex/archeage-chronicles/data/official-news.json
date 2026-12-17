@@ -2,8 +2,17 @@
   "game": "archeage-chronicles",
   "appid": 3218230,
   "source": "Steam ISteamNews/GetNewsForApp/v2 · publisher announcements only",
-  "last_post_at": "2026-12-16T07:30:04Z",
+  "last_post_at": "2026-12-17T08:40:28Z",
   "items": [
+    {
+      "id": "1852363463728331",
+      "title": "Scheduled Maintenance Completed & Patch Notes",
+      "published_at": "2026-12-17T08:40:28Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728331",
+      "excerpt": "Hello, Pioneers.Scheduled maintenance has been completed, and the game is now available again.Please update the game through your Steam Library before launching it.※ If the update…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
     {
       "id": "1852363463723461",
       "title": "Scheduled Maintenance Notice",
