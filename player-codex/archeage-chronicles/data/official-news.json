@@ -2,8 +2,17 @@
   "game": "archeage-chronicles",
   "appid": 3218230,
   "source": "Steam ISteamNews/GetNewsForApp/v2 · publisher announcements only",
-  "last_post_at": "2026-12-17T08:40:28Z",
+  "last_post_at": "2026-12-22T04:39:45Z",
   "items": [
+    {
+      "id": "1852363463750126",
+      "title": "[Event] Karshid, Tyrant of the Ruins Server First Kill Event Winners",
+      "published_at": "2026-12-22T04:39:45Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750126",
+      "excerpt": "Hello, Pioneers.We are pleased to announce the winners of the Karshid, Tyrant of the Ruins Server First Kill Event, held alongside the December 10 update.Karshid has now been defeated…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
     {
       "id": "1852363463728331",
       "title": "Scheduled Maintenance Completed & Patch Notes",
