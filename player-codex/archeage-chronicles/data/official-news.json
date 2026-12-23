@@ -2,8 +2,17 @@
   "game": "archeage-chronicles",
   "appid": 3218230,
   "source": "Steam ISteamNews/GetNewsForApp/v2 · publisher announcements only",
-  "last_post_at": "2026-12-22T04:39:45Z",
+  "last_post_at": "2026-12-23T01:45:22Z",
   "items": [
+    {
+      "id": "1852363463753511",
+      "title": "Scheduled Maintenance Notice",
+      "published_at": "2026-12-23T01:45:22Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753511",
+      "excerpt": "Hello. This is ArcheAge Chronicles Team.We will be conducting scheduled maintenance to ensure a more stable gameplay experience.Maintenance ScheduleDate & Time: December 23, 07:00 –…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
     {
       "id": "1852363463750126",
       "title": "[Event] Karshid, Tyrant of the Ruins Server First Kill Event Winners",
