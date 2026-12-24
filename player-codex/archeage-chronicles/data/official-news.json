@@ -2,8 +2,17 @@
   "game": "archeage-chronicles",
   "appid": 3218230,
   "source": "Steam ISteamNews/GetNewsForApp/v2 · publisher announcements only",
-  "last_post_at": "2026-12-23T08:10:09Z",
+  "last_post_at": "2026-12-24T04:55:57Z",
   "items": [
+    {
+      "id": "1852363463758043",
+      "title": "[CEO Letter] To Our Pioneers",
+      "published_at": "2026-12-24T04:55:57Z",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758043",
+      "excerpt": "Dear Pioneers,Since Early Access began, you’ve shared the moments you’ve loved in ArcheAge Chronicles and told us where we’ve fallen short.Thank you for the time you spend in this…",
+      "source": "Steam · official publisher announcements",
+      "review_status": "official_source_not_gameplay_verified"
+    },
     {
       "id": "1852363463754322",
       "title": "Scheduled Maintenance Completed",
