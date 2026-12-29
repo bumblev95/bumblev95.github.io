@@ -85,12 +85,26 @@
 @media(max-width:600px){#outlook .story summary{grid-template-columns:1fr 53px;font-size:15px;gap:6px}.ordinal{display:none}.chance{font-size:14px}.basis{padding:0}#outlook .brief p{font-size:15px}#program button{padding:11px}}
 </style><style>
 #risk{margin:24px 0;padding:22px;background:#f1eee2;border:1px solid #d8d1bd;border-radius:16px;font-size:14px}#risk h2{font-size:22px;margin:0}#risk h3{font-size:17px;margin:8px 0}#risk p{margin:8px 0 12px}#risk hr{border:0;border-top:1px solid #dfd9ca}.riskTitle,.riskCards{display:flex;align-items:baseline;gap:15px;justify-content:space-between;flex-wrap:wrap}.riskCards{align-items:stretch}.riskCards article{background:#fffdf8;border-radius:10px;padding:16px;flex:1 1 300px;min-width:0}.riskCards article>b{color:#993b1e;font-size:18px}#risk details{background:transparent;padding:10px 0;margin:4px 0;border:none;border-top:1px solid #d1ccba;overflow-wrap:anywhere}#risk summary{font-size:15px}#risk a{text-decoration:underline}.chance{font-size:13px}#risk td{white-space:nowrap}#mast a{white-space:nowrap}@media(max-width:600px){#risk{padding:13px}.riskTitle{gap:3px}#risk h2{font-size:19px}#mast{flex-wrap:wrap}}
+</style><style>#newsTest{margin-top:22px;padding:clamp(14px,3vw,28px);background:#fffdf6;border:1px solid #d6cfbf;border-radius:18px;font-size:15px}
+#newsTest h2{font-size:clamp(21px,3vw,29px);margin:3px 0 8px;line-height:1.35}
+#newsTest .chainTitle small{font-weight:700;color:#ac4b28}
+.chainCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.chainCards article{padding:18px;background:#eef2eb;border-radius:12px;min-width:0}
+#newsTest h3{font-size:30px;margin:4px 0;line-height:1.4}#newsTest h3 span{font-size:15px}
+#newsTest details{border:0;border-top:1px solid #c4cbbb;padding:10px 0;margin:10px 0 0;background:transparent}
+#newsTest .scroll{overflow:auto;margin-top:10px}#newsTest td,#newsTest th{white-space:nowrap;font-size:13px}
+#newsTest summary{font-size:15px}#newsTest a{text-decoration:underline}
+#newsTest .meter{font-size:13px;margin:12px 0}
+.meter>div{margin-bottom:10px}.meter b{float:right}.meter>div>div{height:8px;background:#d4dfd5;border-radius:4px;position:relative;margin-top:5px}
+.meter i{display:block;height:8px;background:#12635c;border-radius:4px}.meter>div+div i{background:#849e95}
+.meter s{position:absolute;top:-3px;bottom:-3px;width:2px;background:#bf4823}
+@media(max-width:710px){.chainCards{grid-template-columns:minmax(0,1fr)}.chainCards article{padding:14px}#newsTest{font-size:14px}}
 </style></head><body><main>
 <div id="mast"><h1>World Event <i>Simulator</i></h1><a href="/">시장 메인 ↗</a></div>
-<a href="#risk" style="display:inline-block;margin:0 0 12px;color:#9e3d26;font-weight:700">감염병·분쟁 조기경보와 과거 검증 ↓</a><div id="months" aria-label="월 선택"></div>
+<a href="#newsTest" style="display:inline-block;margin:0 0 12px;color:#9e3d26;font-weight:700">코로나19와 우크라이나 전쟁 경보 검증 ↓</a><div id="months" aria-label="월 선택"></div>
 <div id="switch"><div><div id="edition">세계 사건 달력</div><div class="turns"><button id="prev" aria-label="이전 달">‹</button><h2 id="monthName">2027년 1월</h2><button id="next" aria-label="다음 달">›</button></div></div><select id="country" aria-label="지구본 국가"><option value="-1">전 세계</option></select></div>
 <div id="book" class="solo"><div id="outlook" aria-live="polite">이달의 전망을 불러오고 있어요.</div></div>
-<section id="risk">조기경보 자료를 확인 중입니다.</section><div id="programTop"><h2 id="agendaTitle">월별 예측</h2><button id="clearDay" hidden>이달 전체 보기</button></div>
+<section id="newsTest">주간 검증 자료를 읽는 중입니다.</section><section id="risk">조기경보 자료를 확인 중입니다.</section><div id="programTop"><h2 id="agendaTitle">월별 예측</h2><button id="clearDay" hidden>이달 전체 보기</button></div>
 <div id="program"></div><p>2027년 관찰 가설 · 2026년 12월 29일 선정<br>기존 43건은 사후 채점을 위해 제목과 월을 보존했습니다. 초기 선정에는 가정값을 사용했고, 해당 수치와 순위는 폐기했습니다. 가설은 분야 순서로 나열합니다. 국가 선택 시 기존 지역 관찰 항목도 함께 볼 수 있습니다.</p>
 <div id="discovery"><div class="map"><canvas id="globe" aria-label="국가를 선택하는 지구본"></canvas></div><div><h2>다른 나라의 이번 달</h2><p>지구본을 돌려 주황색 점을 눌러 보세요.</p><button id="everywhere">전 세계 보기</button></div></div>
 <details id="research"><summary>이전 연구 보관함 · 가정 기반 구모형</summary><p>이 아래는 구모형의 비교·채점용 자료입니다. 임의의 기초 확률과 보정값을 포함하므로 현재 예측으로 사용하지 않습니다.</p><p id="stamp"></p><nav><a href="#countryBox">국가별 기록</a><a href="#methods">30개국 검증</a><a href="#study">모델 비교</a><a href="#live">실전 채점</a><a href="wes/2026-12-28-v1.html">초기 기록</a></nav>
@@ -384,4 +398,4 @@ $('everywhere').onclick=()=>{choose(-1);$('switch').scrollIntoView({behavior:'in
  $('audit').innerHTML=table(['지표','기존','결합 모델'],[['브라이어 점수',num(s[1]),num(s[4])],['실제 50건 포착률',pc(old/50),pc(next/50)],['선택 110건 적중률',pc(old/110),pc(next/110)],['2021–25 오차',...audit.late.map(num)]])+'<p>브라이어 점수는 확률과 실제 결과(0·1)의 제곱 차이 평균으로 낮을수록 좋습니다. 결합 모델의 상대 오차 감소는 '+((1-s[4]/s[1])*100).toFixed(2)+'%입니다. 최근 추세 단독이 이 표본에서 가장 낮은 오차를 기록했습니다. 유형별로 악화된 경우도 있어 개선을 단정할 수 없습니다.</p><details><summary>모델별 오차와 다음 예측 가중치</summary>'+table(['모형','오차','가중치'],['단순 빈도','기존 계절','최근 추세','금리 상태','결합'].map((l,i)=>[l,num(s[i]),i===4?'—':pc(audit.weights[i])]))+'</details><details><summary>유형별 오차 비교</summary>'+table(['사건','기존','결합'],audit.types.map((r,i)=>[events[i].name,...r.map(num)]))+'</details><details><summary>연도별 포착 건수</summary><p>동점에 남은 자리를 균등 배분했습니다.</p>'+table(['연도','실제','기존','결합'],audit.rows.map(r=>[r[0],r[1],r[2].toFixed(2),r[3].toFixed(2)]))+'</details>';
 }
 Promise.all(['wes/state.json','wes/evidence.json','wes/verified.json?v=32','wes/world.json?v=32','wes/learned.json','wes/radar.json'].map((path,i)=>fetch(path,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(err=>{if(i<4)throw err;return null}))).then(([state,records,verified,panel,model,feed])=>{db=records;db.panel=panel;db.verified=verified;start(state,model,feed)}).catch(err=>{$('outlook').textContent='자료를 불러오지 못했어요. 새로고침해 주세요.';$('stamp').textContent='최신 자료를 읽지 못했습니다. 위 초기 기록을 확인하세요.';console.error(err)})
-</script></body></html>
+</script><script src="wes/chain-view.js?v=1"></script></body></html>
