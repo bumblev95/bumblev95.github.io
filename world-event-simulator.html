@@ -75,9 +75,9 @@
 <div id="mast"><h1>World Event <i>Simulator</i></h1><a href="/">시장 메인 ↗</a></div>
 <div id="months" aria-label="월 선택"></div>
 <div id="switch"><div><div id="edition">세계 사건 달력</div><div class="turns"><button id="prev" aria-label="이전 달">‹</button><h2 id="monthName">2027년 1월</h2><button id="next" aria-label="다음 달">›</button></div></div><select id="country" aria-label="지구본 국가"><option value="-1">전 세계</option></select></div>
-<div id="book"><div id="dates" aria-label="날짜별 예측"></div><div id="outlook" aria-live="polite">이달의 전망을 불러오고 있어요.</div></div>
+<div id="book" class="solo"><div id="outlook" aria-live="polite">이달의 전망을 불러오고 있어요.</div></div>
 <div id="programTop"><h2 id="agendaTitle">월별 예측</h2><button id="clearDay" hidden>이달 전체 보기</button></div>
-<div id="program"></div><p>2026.12.29 예측 원본 · 3천만 경로 집계<br>월별 순위는 주요 사건 후보 중 발생 확률순이에요. 날짜별 예측은 별도로 비교해요. 낮은 확률의 1위도 있어요.</p>
+<div id="program"></div><p>2026.12.29 예측 원본 · 3천만 경로 집계<br>월별 순위는 주요 사건 후보 중 발생 확률순이에요. 같은 달에 예측한 사건이 발생하면 적중으로 기록해요. 낮은 확률의 1위도 있어요.</p>
 <div id="discovery"><div class="map"><canvas id="globe" aria-label="국가를 선택하는 지구본"></canvas></div><div><h2>다른 나라의 이번 달</h2><p>지구본을 돌려 주황색 점을 눌러 보세요.</p><button id="everywhere">전 세계 보기</button></div></div>
 <details id="research"><summary>예측 근거와 과거 검증 · 실전 채점</summary><p>세계 20종과 국가별 최대 12종을 구분해 비교합니다. 월별 긴장 상태를 전이시키며 같은 상태의 경로는 이항분포로 묶어 계산했습니다. 연계 강도와 파급 범위는 가정입니다. 미국은 시장 기대, 이스라엘은 시장 전망을 참고했고 호주와 프랑스의 75%, 90%는 판단값입니다. 아래 기존 모델의 점수와 일일 갱신은 이 고정판과 별개입니다.</p><p id="stamp"></p>
 <nav><a href="#countryBox">국가별 기록</a><a href="#methods">30개국 검증</a><a href="#study">모델 비교</a><a href="#live">실전 채점</a><a href="wes/2026-12-28-v1.html">초기 기록</a></nav>
@@ -242,32 +242,26 @@ function picks(t){
  }
  return ids.filter(i=>i!==4&&i!==5).sort((a,b)=>hits[t][b]-hits[t][a]);
 }
+function monthly(t){
+ const rows=picks(t).slice(0,3).map(i=>{
+ let [id,title,rule]=pool[i];
+ for(let [r,[a,b]] of [[6,7],[10,11],[17,18]].entries())if(i===a||i===b)rule+=' '+['미국 칩 규제와 중국 광물 통제','석유 수송 차질과 선사 우회','북미 순환 정전과 데이터센터 연결 제한'][r]+'가 같은 달에 함께 발생할 확률은 '+pct(joints[t][r])+'예요.';
+ return {id,title,rule,n:hits[t][i],key:i<322?id:'c'+Math.floor((i-322)/2)+(i%2?'-rate25':'-fx5')}
+ });
+ for(const [mo,,i,k,,title,rule,url] of calls)if(mo===t+1&&(country<0||i===country))rows.push({id:k===3?'w20':'w4',title,rule,url,n:k===0?hits[t][4]:odds[k-1],key:['w4','il-hold325','au-hold485','fr-runoff'][k]});
+ return rows.sort((a,b)=>b.n-a.n);
+}
 function almanac(){
- const m=selected+1,arr=picks(selected),h=hits[selected];
- const days=calls.filter(([mo,d,i])=>mo===m&&(country<0||i===country));
+ const m=selected+1,ym='2027-'+String(m).padStart(2,'0');
  $('monthName').textContent='2027년 '+m+'월';
  $('edition').textContent=(country<0?'세계':names[country])+' 예측 달력';
- const story=(id,label,title,body)=>'<details class="story"><summary>'+art({id})+'<span><small>'+e(label)+'</small>'+e(title)+'</span></summary><p>'+e(body)+'</p></details>';
- const daily=days.map(([mo,d,i,k,short,title,reason,url])=>story(k===3?'w20':'w4',d+'일 · '+names[i]+' · '+pct(k===0?h[4]:odds[k-1]),title,reason).replace('</p>',' '+linkOut(url,'근거')+'</p>'));
- $('outlook').innerHTML='<div class="issue">'+m+'월 주요 사건 예측</div>'+arr.slice(0,3).map((i,j)=>{
- let [id,title,rule]=pool[i],extra='';
- for(let [r,[a,b]] of [[6,7],[10,11],[17,18]].entries())if(i===a||i===b)extra+=' '+['미국 칩 규제와 중국 광물 통제','석유 수송 차질과 선사 우회','북미 순환 정전과 데이터센터 연결 제한'][r]+'가 같은 달에 함께 발생할 확률은 '+pct(joints[selected][r])+'예요.';
- return story(id,(j+1)+'위 · '+pct(h[i])+(h[i]<6000000?' · 낮은 가능성':''),title,rule+extra)
- }).join('')+(daily.length?'<div class="issue">날짜별 결과 예측</div>'+daily.join(''):'');
- $('dates').hidden=!days.length;
- $('book').classList.toggle('solo',!days.length);
- let html=[...'일월화수목금토'].map(x=>'<b>'+x+'</b>').join('');
- const offset=new Date(2027,selected,1).getDay(),count=new Date(2027,m,0).getDate();
- html+='<span></span>'.repeat(offset);
- for(let j=1;j<=count;j++){
- let a=days.find(x=>x[1]===j);
- html+=a?'<button data-date="'+j+'"><span>'+j+'</span><i>'+e(a[4])+'</i></button>':'<div>'+j+'</div>'
- }
- $('dates').innerHTML=html+'<span></span>'.repeat((7-(offset+count)%7)%7);
+ $('outlook').innerHTML='<div class="issue">'+m+'월에 예상되는 일</div>'+monthly(selected).map(({id,title,rule,n,url,key},j)=>{
+ const token=ym+'/'+key,ans=d.monthlyOutcomes?.[token]??d.outcomes?.[token];
+ const result=ans?.actual===1&&ans.occurred?.slice(0,7)===ym?' · 적중':ans?.actual===0&&ans.complete&&ans.date?.slice(0,7)>ym?' · 미발생':'';
+ return '<details class="story" data-key="'+e(token)+'"><summary>'+art({id})+'<span><small>'+(j+1)+'위 · '+pct(n)+(n<6000000?' · 낮은 가능성':'')+result+'</small>'+e(title)+'</span></summary><p>'+e(rule)+(url?' '+linkOut(url,'근거'):'')+'</p></details>';
+ }).join('');
  $('agendaTitle').textContent='2027년 월별 1순위 사건';
- $('clearDay').hidden=true;
- $('program').innerHTML=hits.map((z,t)=>{let i=picks(t)[0];return '<button data-m="'+t+'" aria-pressed="'+(t===selected)+'"><b>'+(t+1)+'월</b><small>'+pct(z[i])+'</small><strong>'+e(pool[i][1])+'</strong></button>'}).join('');
- $('dates').onclick=ev=>{let b=ev.target.closest('button');if(!b)return;let x=$('outlook').querySelectorAll('details')[3+days.findIndex(a=>a[1]===+b.dataset.date)];x.open=true;x.scrollIntoView({block:'center'})};
+ $('program').innerHTML=hits.map((z,t)=>{let {n,title}=monthly(t)[0];return '<button data-m="'+t+'" aria-pressed="'+(t===selected)+'"><b>'+(t+1)+'월</b><small>'+pct(n)+'</small><strong>'+e(title)+'</strong></button>'}).join('');
 }
 $('program').onclick=ev=>{let b=ev.target.closest('button');if(b){$('months').children[+b.dataset.m].click();$('switch').scrollIntoView()}};
 $('everywhere').onclick=()=>{choose(-1);$('switch').scrollIntoView({behavior:'instant'})};
