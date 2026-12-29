@@ -1,5 +1,7 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>World Event Simulator · 2027 세계 사건 전망</title><link rel="stylesheet" href="wes/atlas.css"><link rel="stylesheet" href="wes/paint0.css"><link rel="stylesheet" href="wes/paint1.css"><script src="wes/globe.js?v=30"></script></head><body><main>
-<nav><a href="/">← 시장 메인</a><a href="#countryBox">국가별 기록</a><a href="#study">모델 비교</a><a href="#live">실전 채점</a><a href="/outlook-2027.html">경제 전망</a><a href="wes/2026-12-28-v1.html">초기 기록</a></nav>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>World Event Simulator · 2027 세계 사건 전망</title><link rel="stylesheet" href="wes/atlas.css"><link rel="stylesheet" href="wes/paint0.css"><link rel="stylesheet" href="wes/paint1.css"><script src="wes/globe.js?v=32"></script><style>.folio{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:18px 0;padding:22px 0;border-block:1px solid #b7b9ab}.folio h3,.signalrow{margin:9px 0;line-height:1.48;word-break:keep-all}.monthspark{display:flex;align-items:flex-end;gap:3px;min-height:100px}.tm{display:grid;gap:5px;align-content:end;justify-items:center;flex:1;padding:2px;border-radius:2px;background:none;color:#194f50;font-size:12px;height:104px}.tm i{background:#7ea49a;display:block;width:78%;border-radius:3px 3px 0 0}.tm[aria-pressed=true] i{background:#c03917}.tm[aria-pressed=true]{background:#fae4ba;color:#903416}.signalrow{display:flex;justify-content:space-between;border-top:1px solid #ddd8c8;padding:10px 0;gap:10px;align-items:center}.signalrow small{display:block;font:12px/1.6 sans-serif;color:#52605e}.signalrow span{font:24px Georgia,serif;text-align:right;color:#af3519;white-space:nowrap}.directory{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.directory button{font:inherit;background:transparent;color:#103e40;text-align:left;border-bottom:1px solid #c1bfb6;border-radius:0;padding:10px 4px}.directory button:hover{background:#fae4ba}.directory b,.directory small{display:block}.directory small{margin-top:6px}.directory b{color:#b13d21}#methods .box,#pulse .box,.folio>*{min-width:0}#methods table{min-width:510px}#pulse .box table{min-width:500px}
+@media(max-width:740px){.folio,.directory{grid-template-columns:1fr;gap:9px}.tm{min-width:0}.signalrow{font-size:14px}.signalrow span{font-size:21px}}
+</style></head><body><main>
+<nav><a href="/">← 시장 메인</a><a href="#countryBox">국가별 기록</a><a href="#methods">30개국 검증</a><a href="#study">모델 비교</a><a href="#live">실전 채점</a><a href="/outlook-2027.html">경제 전망</a><a href="wes/2026-12-28-v1.html">초기 기록</a></nav>
 <header><h1>World Event <i>Simulator</i></h1><p id="stamp">2027 세계 사건 전망 · 불러오는 중</p></header>
 <div id="months" aria-label="월 선택"></div>
 <div class="hero">
@@ -7,7 +9,7 @@
 <div id="lead" class="lead"></div>
 <div class="cal"><div class="head"><button id="prev" aria-label="이전 달">‹</button><b id="monthName"></b><button id="next" aria-label="다음 달">›</button></div><div class="week" id="week"></div><div id="agenda"></div></div>
 </div>
-<div class="bar"><span>달력은 공식 일정, 순위는 월별 시나리오예요. 가정 기반 수치는 실제 발생률로 검증되지 않았어요.</span><a href="#countryBox" id="goto">국가별 기록 ↓</a></div>
+<div class="bar"><span>지구본에서 나라를 골라 월별 전망과 검증 결과를 확인하세요. 가정 기반 수치는 실제 발생률로 검증되지 않았어요.</span><a href="#countryBox" id="goto">국가별 기록 ↓</a></div>
 <div id="metrics"></div>
 <div id="filters"><input id="q" type="search" aria-label="사건 검색" placeholder="국가·사건 검색"><select id="group" aria-label="분야"><option value="">전체 분야</option></select><select id="scope" aria-label="표본"><option value="">전체 후보</option><option>과거 기록</option><option>가정 기반</option><option>국가별</option></select></div>
 <div id="pulse"></div><section><div id="list" aria-live="polite"></div><button id="more" hidden>더 보기</button></section>
@@ -15,7 +17,7 @@
 <div id="case" class="box"></div>
 <details><summary>30개국 신용등급 하향 기록 비교</summary><div id="ratingTable"></div></details>
 <details><summary>30개국 대규모 시위 기록 비교</summary><div id="protestTable"></div></details>
-<div id="ledger"></div><h2 id="study">어떤 예측이 더 정확했을까?</h2>
+<div id="methods"></div><div id="ledger"></div><h2 id="study">어떤 예측이 더 정확했을까?</h2>
 <p>매년 직전 연도까지의 자료로 다음 해 열두 달을 예측했습니다. 브라이어 점수는 작을수록 좋습니다. 서로 다른 표에서 나온 점수는 합산하지 않았습니다.</p>
 <div id="summary"></div>
 <details><summary>분석 자료와 빠진 기록</summary>
@@ -66,7 +68,7 @@ function start(d){
  if(events.some((x,i)=>x.id!==d.ids[i]))throw Error('catalog');
  const audit=d.audit,s=audit.scores,old=audit.rows.reduce((a,b)=>a+b[2],0),next=audit.rows.reduce((a,b)=>a+b[3],0),months=Array.from({length:12},(_,i)=>'2027-'+String(i+1).padStart(2,'0'));
  let selected=Math.min(11,Math.max(0,months.findLastIndex(m=>m<=d.asof.slice(0,7)))),limit=10;
- $('stamp').textContent='2027 세계 사건 전망 · '+d.asof+' 기준 · 매일 07:15 레지나 시간';
+ $('stamp').textContent='30개국 연구판 2026-12-29 · 일일판 '+d.asof+' · 07:15 레지나 시간';
  if(Date.now()-Date.parse(d.asof)>48*3600000)$('stamp').textContent+=' · 최근 갱신 여부 확인 필요';
  $('metrics').innerHTML=stat('후보 수',events.length+'개')+stat('과거 포착률',pc(next/50))+stat('실전 판정',d.scores.length+'건');
  for(const g of new Set(events.map(x=>x.group)))$('group').add(new Option(g,g));
@@ -82,11 +84,52 @@ function start(d){
  const b=V.bounds[x.id],rows=checked(x.id),no=V.exclusions[x.id];
  return !b?'':'<details><summary>'+e(x.name)+' · '+(b[0]?b[0]+'개월 확인':V.terms[x.id]?'임기 대조 · 사임 없음':'판정 보류')+'</summary><p>'+e(x.rule)+'</p>'+recordLinks(rows)+(no?'<p>제외 사례　'+linkOut(...no)+'</p>':'')+(b[0]?'<p>오차 감소 하한　'+signed(b[1])+'　최근 5년　'+signed(b[2])+' · '+(applied.includes(x.id)?'기초값 보정':'기존 유지')+'</p>':V.terms[x.id]?'<p>2010~2025년 중도 사임 없음 · 통상 선거 및 탄핵 파면 제외</p>':'<p>확정한 발생월이 부족해 성능을 평가하지 않았습니다.</p>')+'</details>'
  }
- $('ledger').innerHTML='<h2>사건 판정 장부</h2><p>기존 288개 중 '+Object.values(V.bounds).filter(x=>x[0]).length+'개에서 발생 근거를 찾았습니다. 같은 달의 여러 건은 한 번만 셉니다. 수반 임기를 대조한 6개 후보는 발생 0개월, 나머지 242개는 미확인이며, 발생 확률이 0이라는 뜻은 아닙니다.</p><div class="box"><h3>기초 확률을 수정한 후보</h3>'+
+ $('ledger').innerHTML='<h2>사건 판정 장부</h2><p>기존 288개 중 '+Object.values(V.bounds).filter(x=>x[0]).length+'개에서 발생 근거를 찾았습니다. 같은 달의 여러 건은 한 번만 셉니다. 수반 임기를 대조한 6개 후보는 발생 0개월, 나머지 226개는 미확인이며, 발생 확률이 0이라는 뜻은 아닙니다.</p><div class="box"><h3>기초 확률을 수정한 후보</h3>'+
  table(['사건','이전','보정','오차 감소 하한'],applied.map(id=>[named[id],pc(base.find(x=>x.id===id).prior),pc(V.bounds[id][4][0]),signed(V.bounds[id][1])]))+
  '<p>2015~2025년 매년 직전 연도까지 확인된 발생월에 기존 기초값 48개월분을 더해 평균을 냈습니다. 기초값보다 높을 때만 올리는 방식입니다. 미확인 달은 어느 결과든 가능한 상태로 두고 기존 브라이어 오차에서 새 오차를 뺀 값의 최솟값을 구했습니다. 확률을 올렸을 때는 미확인 달에 모두 발생하지 않는 경우가 최솟값입니다. 확인 기록에 오류가 있으면 하한도 달라집니다.</p><p>전체 기간과 2021~2025년 모두 하한이 양수인 후보만 선택했습니다. 사후 선택 결과이며 실시간 기사와 사건 간 연쇄 효과를 넣기 전의 비교입니다.</p></div>'+
  '<details><summary>국제 사건 16개 · 확인 및 보류</summary>'+events.slice(6,22).map(checkDetails).join('')+'</details><details><summary>한국 월별 전망 · 별도 검증</summary>'+
  table(['대상','월 구분 없음','월 구분','오차 감소'],[V.bok,V.ty].map((z,i)=>[i?'영향 태풍 발생':'기준금리 변경',...z.scores.map(num),pc(1-z.scores[1]/z.scores[0])]))+'<p>두 지표는 288개와 별도입니다. 2010~2025년 기록으로 2015~2025년 132개월을 순차 평가했습니다. 금리는 2017년부터 3·6·9·12월을 비정례 월로, 이전은 매월 정례로 분류한 근사입니다. 태풍은 한국에 영향을 준 태풍의 발생 월 기준입니다. 각 그룹에 전체 빈도 4회분을 더했습니다. 2026년은 학습에서 제외했습니다.</p><p>한국은행 추이표의 2018년 4월 20일 2% 행은 전후 결정문과 맞지 않아 제외했습니다. '+linkOut(V.kr[3],'4월 결정')+' · '+linkOut(V.kr[5],'5월 결정')+'</p></details>';
+ const P=db.panel, cities='뉴욕 토론토 멕시코시티 상파울루 부에노스아이레스 산티아고 런던 파리 베를린 로마 마드리드 바르샤바 키이우 모스크바 이스탄불 텔아비브 테헤란 카이로 요하네스버그 라고스 뉴델리 카라치 다카 상하이 도쿄 서울 타이베이 마닐라 자카르타 시드니'.split(' ');
+ const label=['통화가치 5% 이상 하락','정책금리 0.25%p 이상 변동','국가 신용등급 강등 기록','최대 5만 명 이상 시위 시작'];
+ const pick=[0,3,1,0],method=['누적 빈도','자체 추세·계절','지역·사건 추가','보도 신호 추가'];
+ function forecastRows(i,m){
+ const h=P.weather.sites[i],r=[];
+ for(let j=0;j<2;j++){
+ let [b,p]=h[3][m+12*j];
+ r.push({title:cities[i]+' 일평균 '+h[2][j]+'°C '+(j?'이하':'이상')+' 3일 연속',b,p,id:j?'w0':'w17',why:'도시별 계절 모형',key:4+j})
+ }
+ for(const [j,obj] of Object.entries(P.countries[i])){
+ let choice=j==='2'&&obj.test[1]===0?0:pick[j],a=obj.p[m],title=label[j];if(j==='1'&&[7,8,9,10].includes(i))title='유로존 '+title;
+ if(j==='0')title=(P.meta[i][0]==='EER'?'명목실효환율':'달러 대비 가치')+' 5% 이상 하락';
+ r.push({title,b:a[0],p:a[choice],why:method[choice],id:['w14','w4','w14','w20'][j],key:+j})
+ }
+ return r.sort((a,b)=>(b.p-b.b)-(a.p-a.b)||b.p-a.p)
+ }
+ const shift=x=>(x>0?'+':'')+(x*100).toFixed(1)+'%p';
+ function viewPanel(i,m){
+ let rows=forecastRows(i,m),[day,news,chain,url]=P.context[i],h=P.weather.sites[i],meta=P.meta[i],pair=P.countries[i],key=rows[0],hot=key.p-key.b>=.01;
+ const heading=names[i]+' · '+(m+1)+'월';
+ const bars=Array.from({length:12},(_,n)=>{
+ let x=forecastRows(i,n).find(t=>t.key===key.key);
+ return '<button class="tm" aria-label="'+(n+1)+'월 전망 보기" title="'+pc(x.p)+'" data-select="'+n+'" aria-pressed="'+(n===m)+'"><i style="height:'+Math.max(2,x.p*78)+'px"></i>'+(n+1)+'</button>'
+ }).join('');
+ const scale=rows.map(x=>'<div class="signalrow"><div>'+e(x.title)+'<small>'+x.why+' · 기본 '+pc(x.b)+'</small></div><span>'+pc(x.p)+'<small>'+shift(x.p-x.b)+'</small></span></div>').join('');
+ const stats=Object.entries(pair).map(([k,v])=>[label[k],v.test[1]+'/'+v.test[0],...v.test.slice(2).map(num)]);
+ const testLink=Object.entries(pair).map(([k,x])=>[label[k],...x.p[m].map(pc)]);
+ const scenario='<details><summary>이달에 사건을 연결하면 얼마나 달라질까?</summary><p>연계 전후로 각각 학습한 모형을 비교합니다. 실제로 인과관계가 있거나 특정 기사 때문에 확률이 변했다는 뜻은 아닙니다. 오차가 커진 실험값도 비교용으로 표시합니다.</p><div style="overflow:auto">'+table(['대상','빈도','자체','연계','보도 포함'],testLink)+'</div><p>비교 범위 · '+['북미','남미','유럽','우크라이나·러시아','튀르키예·이스라엘·이란·이집트','남아공·나이지리아','남아시아','동아시아·동남아시아·호주'][[0,0,0,1,1,1,2,2,2,2,2,2,3,3,4,4,4,4,5,5,6,6,6,7,7,7,7,7,7,7][i]]+' · 지역 및 자국의 선행 기록과 보도 신호를 함께 사용했습니다.</p></details>';
+ const details='<details><summary>'+names[i]+' 모형별 검증과 자료 시점</summary><div style="overflow:auto">'+table(['대상','발생/평가','빈도','자체','연계','보도 포함'],stats)+'</div><p>'+cities[i]+' 기온 두 방향 합산　'+h[4][1]+'/'+h[4][0]+'개월 · 빈도 '+num(h[4][2])+' → 계절 '+num(h[4][3])+'</p><p>최근 보도 신호 건수 · 정치·노동 / 재난·인프라 / 기업·제재　'+P.signals[i].map(x=>Math.round(Math.expm1(x))).join(' / ')+'<br>2026년 10월~12월 28일 영문 시사 기록에서 주제와 국가를 함께 언급한 수입니다. 기사의 실제 발생 여부나 방향을 뜻하지 않습니다.</p><p>BIS 관측은 2026년 10월까지 사용합니다. '+(pair[0]?'환율 '+Math.min(202610,meta[2]):'환율 제외')+' · '+(pair[1]?'금리 '+Math.min(202610,meta[3]):'금리 제외')+' · 등급·시위·기온은 2025년까지. 누락 지표는 생략합니다. 유로존의 금리 비교는 공통 ECB 기준입니다.</p></details>';
+ let text='<div class="folio"><div><small>2026.12.'+day+'　/　'+linkOut(url,'현지 상황 원문')+'</small><h3>'+e(news)+'</h3><p>'+e(chain)+'</p><small>상황이 이어질 때의 가설입니다. 이 기사 하나에 확률을 붙이지 않았습니다.</small></div><div><small>2027　/　'+(hot?'평소보다 높아진 지표':'월별 비교')+'</small><h3>'+e(key.title)+'</h3><div class="monthspark">'+bars+'</div></div></div>';
+ text+='<div class="box"><h3>'+heading+' 전망</h3><p>누적 빈도보다 높아진 폭 순서입니다. 기본값은 소표본을 보정한 빈도입니다. 각 항목의 발생 기준과 검증 기간이 다릅니다.</p>'+scale+scenario+details+'<p><a href="#methods">전체 검증 결과와 판정 기준 ↓</a></p></div>';
+ return {text,key,hot}
+ }
+ function yearbook(){
+ let names4=['환율 급락','금리 변동','등급 강등','시위 시작'];
+ const trials=section=>table(['대상','발생/평가','빈도','자체','연계','보도 포함'],P.scores.map((v,j)=>[names4[j],v[section][1]+'/'+v[section][0],...v[section].slice(2).map(num)]));
+ let weather=P.weather.scores;
+ $('methods').innerHTML='<h2>30개국 월별 전망은 얼마나 맞았나</h2><div class="box"><p>2015~2025년, 시위는 2021~2025년입니다. 한 해씩 학습 기간을 늘리며 다음 12개월을 예측했습니다. 브라이어 점수는 낮을수록 좋습니다.</p><div style="overflow:auto">'+trials(0)+'</div><p>금리에는 보도까지 포함한 모형, 등급에는 자체 추세 모형을 사용합니다. 환율과 시위는 연계 모형의 오차가 커 빈도만 참고합니다. 등급 강등이 검증 기간에 한 번도 없던 국가는 빈도를 유지합니다. 금리는 현재 전망에 사용 가능한 19개 통화권 중 13곳에서 빈도 대비 오차가 감소했습니다.</p><details><summary>2023~2025년만 비교</summary><div style="overflow:auto">'+trials(1)+'</div><p>최근 3년 금리 오차는 자체 추세 모형이 가장 낮았습니다. 과거 결과를 보고 모형을 골랐으며 독립적인 미래 실적은 아닙니다.</p></details><details><summary>자료와 사건의 연결 방식</summary><p>자체 모형에 직전 발생률, 같은 달 이력과 계절을 넣었습니다. 연계 모형은 자국과 같은 권역의 환율 급락·금리 변동·등급 하락·시위 기록을 추가합니다. 마지막 모형은 10월부터 12월 28일까지의 정치·노동, 재난·인프라, 기업·제재 보도량과 권역 평균을 추가합니다. 시차에 따라 영향이 달라지는 로지스틱 회귀입니다. 관찰된 연관성만 평가합니다.</p><p>월말 기준 전월 대비 정책금리 절대 변동과 명목실효환율 하락을 사용합니다. 실효환율이 없으면 달러 대비 통화가치입니다. ECB는 중복 집계하지 않고 프랑스를 대표 입력으로 사용합니다. 등급과 시위는 아래 자료의 기록 기준입니다. 시위는 최대 규모 5만 이상인 시위의 시작 월로, 한 도시 하루 5만 기준과 별개입니다.</p><p>이전 해 10월까지의 금융 관측과 전전년 말까지의 등급·시위 기록을 사용합니다. 누락된 보도 월은 신호에 기여하지 않습니다. 이후 개정된 통계와 기사 편집, 국제 보도 편중에 따른 오차가 남습니다. 새 월별 전망은 12월 29일 연구판이고, 기존 일일 채점 후보와 분리됩니다.</p><p>'+linkOut('https://data.bis.org/topics/CBPOL','BIS 금리')+' · '+linkOut('https://data.bis.org/topics/EER','실효환율')+' · '+linkOut('https://data.bis.org/topics/XRU','환율')+' · '+linkOut('https://en.wikipedia.org/wiki/Portal:Current_events','시사 기록')+' · '+linkOut('https://github.com/bumblev95/bumblev95.github.io/tree/main/wes/research','검증 코드')+'</p></details><details><summary>도시별 고온·저온의 기준</summary><p>도시별 2000~2009년의 일평균 기온 상위 또는 하위 2% 경계를 0.1도 단위로 반올림해 비교했습니다. 해당 월 안에 사흘 연속 기준을 충족한 경우입니다. 국가 전체의 재난 확률은 아닙니다. 2010년부터 학습해 2015~2025년 두 방향 '+weather[0]+'건에서 누적 빈도 '+num(weather[2])+' → 같은 달 빈도 보정 '+num(weather[3])+'입니다. 과거 같은 달 기록에 전체 빈도 2회분을 더했습니다. '+linkOut('https://open-meteo.com/en/docs/historical-weather-api','Open-Meteo · ERA5 재분석')+' · '+linkOut('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+'</p></details></div>'
+ }
+ yearbook()
+
  function countryLead(list){
  const m=selected+1,header='<span class="eyebrow">2027 · '+m+'월　/　'+names[country]+'</span>';
  const matched=V.rows.filter(r=>r[1]%100===m&&list.some(x=>x.id===r[0]));
@@ -94,15 +137,21 @@ function start(d){
  const kr=country===25&&list.length===10;
  const meeting=[14,25,0,9,27,0,15,26,0,15,25,0][selected];
  const storm=V.ty.obs.filter(t=>t%100===m).length;
- const overlay=kr?'<div class="box"><h3>한국 · '+m+'월의 두 가지 관측 지표</h3><p>'+linkOut(V.kr[1],meeting?m+'월 '+meeting+'일 한국은행 회의':'정례 금리 결정 회의 없음')+'　'+linkOut(V.kr[0],'금리 변경')+' '+pc(V.bok.p[selected])+'</p><p>'+linkOut(V.kr[2],'한국에 영향을 줄 태풍 발생')+'　'+pc(V.ty.p[selected])+' · 과거 같은 달 16년 중 '+storm+'년</p><small>회의 개최와 금리 변경은 별개입니다. 태풍은 발생 월 기준이며 대피령 확률과 다릅니다. 두 지표는 실전 채점과 분리한 월별 추정입니다.</small></div>':'';
+ const overlay=kr?'<div class="box"><h3>한국 · '+m+'월 공식 일정과 별도 추정</h3><p>'+linkOut(V.kr[1],meeting?m+'월 '+meeting+'일 한국은행 회의':'정례 금리 결정 회의 없음')+'　'+linkOut(V.kr[0],'금리 변경')+' '+pc(V.bok.p[selected])+'</p><p>'+linkOut(V.kr[2],'한국에 영향을 줄 태풍 발생')+'　'+pc(V.ty.p[selected])+' · 과거 같은 달 16년 중 '+storm+'년</p><small>위 국제 비교는 월말 순변동 0.25%p 이상, 이 표는 한국은행 금리 변경 이력과 정례회의 월로 추정합니다. 태풍은 발생 월 기준이며 대피령 확률과 다릅니다. 두 지표는 실전 채점과 분리한 월별 추정입니다.</small></div>':'';
  let topic=signals[0],ty=kr&&storm>0&&V.ty.p[selected]>V.bok.p[selected];
  let view=topic?art(topic)+'<strong>'+pc(topic.p)+'</strong><h3>'+e(topic.name)+'</h3><small>최근 신호 반영 · '+linkOut(d.news.find(n=>n.id===topic.id&&n.sign===1).url,'관련 자료')+'</small>':kr&&(ty||meeting)?art({id:ty?'w0':'w4'})+'<strong>'+pc((ty?V.ty:V.bok).p[selected])+'</strong><h3>'+(ty?'한국에 영향을 줄 태풍 발생':'한국은행 기준금리 변경')+'</h3><small>별도 전망 · '+(ty?'기상청 과거 발생 월 기준':m+'월 '+meeting+'일 정례회의 예정')+'</small>':art({id:'w15'})+'<h3>이달의 뚜렷한 신호 없음</h3><small>기초 확률만으로 1위를 정하지 않습니다.</small>';
+ const panel=viewPanel(country,selected),highlight=panel.key;
+ if(!topic&&list.length===10){
+ if(panel.hot&&!(kr&&ty&&V.ty.p[selected]>highlight.p))view=art({id:highlight.id})+'<strong>'+pc(highlight.p)+'</strong><h3>'+e(highlight.title)+'</h3><small>누적 빈도 대비 '+shift(highlight.p-highlight.b)+' · 별도 월별 전망</small>';
+ else if(!panel.hot&&!(kr&&(ty||meeting)))view=art({id:'w15'})+'<h3>뚜렷한 상승 신호 없음</h3><small>관측 지표 중 기본값을 1%p 이상 웃도는 항목이 없습니다.</small>';
+ }
  $('lead').innerHTML=header+view;
- $('pulse').innerHTML=overlay+(matched.length?'<details open><summary>과거 '+m+'월에 실제로 있었던 일 · 예측과 별개</summary>'+recordLinks(matched)+'</details>':'')+'<p>아래 후보는 분야별로 정리했습니다. 월별 신호가 없는 수치는 참고용입니다. 기사나 연쇄 효과로 소폭 변해도 순위를 매기지 않습니다.</p>';
+ $('pulse').innerHTML=panel.text+overlay+(matched.length?'<details open><summary>과거 '+m+'월에 실제로 있었던 일 · 예측과 별개</summary>'+recordLinks(matched)+'</details>':'')+'<p>아래 후보는 분야별로 정리했습니다. 월별 신호가 없는 수치는 참고용입니다. 기사나 연쇄 효과로 소폭 변해도 순위를 매기지 않습니다.</p>';
  }
  $('ledger').innerHTML+='<details><summary>8개국 수반 중도 사임 · 1,056개월 별도 검증</summary><p>대통령제는 대통령, 의원내각제는 총리, 프랑스는 대통령의 임기와 교체 사유를 대조했습니다. 통상 선거와 탄핵 파면은 제외합니다. 2015~2025년 발생 5개월, 기초값 0.8% 고정 대비 오차 0.004723 → 0.004691입니다. 이 실험은 확률 하향도 허용합니다. 캐나다와 영국은 오차가 늘었고 나머지 6개국은 양성 사례가 없어 하향안은 채택하지 않았습니다.</p>'+table(['국가','발생월','고정','상하향 실험'],Object.entries(V.terms).map(([id,r])=>[names[+id.split('-')[0].slice(1)],r[0],num(r[1]),num(r[2])]))+'<p>영국은 별도의 상향 전용 보정만 적용합니다. 국가별 기록에서 임기 및 사임 근거를 볼 수 있습니다.</p></details>';
 
  let country=-1;
+ $('pulse').onclick=ev=>{let b=ev.target.closest('button');if(!b)return;if(b.dataset.select!=null){selected=+b.dataset.select;reset()}else if(b.dataset.country!=null){choose(+b.dataset.country);$('lead').scrollIntoView({block:'center'})}};
  $('region').add(new Option('전 세계',-1));
  names.forEach((name,i)=>{for(let select of ['country','region'])$(select).add(new Option(name,i))});
  const rotate=globe(names,choose);
@@ -143,6 +192,9 @@ function start(d){
  $('lead').innerHTML=top?'<span class="eyebrow">2027 · '+(selected+1)+'월　/　'+(country<0?'전체':names[country])+'</span>'+art(top)+'<strong>'+pc(top.p)+'</strong><h3>'+e(top.name)+'</h3><small>'+e(top.kind)+' 기반 · 선택 범위 1위</small>':'<p>일치하는 후보가 없어요. 검색어 또는 필터를 바꿔 보세요.</p>';
 
  if(country>=0&&list.length)countryLead(list);
+ if(country<0){
+ $('pulse').innerHTML='<details><summary>'+(selected+1)+'월 · 30개국 전망 한눈에 보기</summary><p>누적 빈도보다 1%p 이상 높아진 항목 중 차이가 가장 큰 지표입니다. 국가를 누르면 전체 전망과 원문이 열립니다.</p><div class="directory">'+names.map((name,i)=>{const t=forecastRows(i,selected)[0];return '<button data-country="'+i+'"><b>'+name+'</b><small>'+(t.p-t.b>=.01?e(t.title)+' · '+pc(t.p):'뚜렷한 상승 신호 없음')+'</small></button>'}).join('')+'</div></details>'
+ }
  $('list').innerHTML='<h2 style="margin:0">'+(selected+1)+'월 · '+(country>=0?'분야별 참고 확률':limit===10?'TOP '+Math.min(10,list.length):'전체 순위')+'</h2><small>'+list.length+'개 중 '+Math.min(list.length,limit)+'개 표시 · '+(d.forecast[month]?'최신 예측':'월초 고정')+(country>=0?' · 순위 없음':' · 동률은 등록 순서')+'</small>'+list.slice(0,limit).map((x,i)=>{
  const answer=d.outcomes[month+'/'+x.id],lock=fixed?.p[d.ids.indexOf(x.id)];
  return '<details><summary class="rank"><small>'+(country>=0?'·':i+1)+'</small>'+art(x)+'<div><small>'+e(x.group)+' · <span class="tag">'+e(x.kind)+' 기반</span>'+(answer?(answer.actual?' · 발생 확인':' · 미발생 확인'):'')+'</small>'+e(x.name)+'<u><i style="width:'+pc(x.p)+'"></i></u></div><span class="num">'+pc(x.p)+'</span></summary><p>'+e(x.rule)+'<br>'+recordLinks(checked(x.id))+proof(x)+'<br>사건 ID '+e(x.id)+(x.prior?' · 기초값 '+pc(x.prior):'')+(lock==null?'':' · 고정 예측 '+pc(lock))+'<br>'+(answer?e(answer.note)+' '+anchor(answer):'아직 판정되지 않았습니다.')+'</p></details>'
@@ -151,12 +203,12 @@ function start(d){
  }
  function reset(){limit=10;render()}
  months.forEach((m,i)=>{let b=document.createElement('button');b.textContent=(i+1)+'월';b.onclick=()=>{selected=i;reset()};$('months').append(b)});
- $('more').onclick=()=>{limit=limit===10?events.length:10;render()};$('q').oninput=$('scope').onchange=$('group').onchange=reset;render();if(location.hash==='#korea')choose(25);
+ $('more').onclick=()=>{limit=limit===10?events.length:10;render()};$('q').oninput=$('scope').onchange=$('group').onchange=reset;render();if(location.hash==='#korea')choose(25);else if(/^#country-([0-9]|[12][0-9])$/.test(location.hash))choose(+location.hash.split('-')[1]);
  const news=d.news.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(x=>'<p><em>'+e(named[x.id])+' '+(x.sign===1?'↑':'↓')+'</em><br>'+e(x.note)+'<br>'+anchor(x)+'</p>');
  $('feed').innerHTML=news.slice(0,6).join('')+(news.length>6?'<details><summary>추가 근거 '+(news.length-6)+'건</summary>'+news.slice(6).join('')+'</details>':'')||'최근 60일간 등록된 근거가 없습니다.';
  const locked=Object.values(d.locked).reduce((s,x)=>s+x.p.filter(v=>v!=null).length,0);
  $('results').innerHTML='<div class="stats">'+stat('고정 예측',locked)+stat('판정 대기',locked-d.scores.length)+stat('브라이어 점수',d.scores.length?num(d.scores.reduce((s,x)=>s+x.loss,0)/d.scores.length):'대기')+'</div>'+(d.scores.length?d.scores.slice().reverse().map(x=>{let z=d.outcomes[x.month+'/'+x.id];return '<details><summary>'+e(x.month)+' · '+e(named[x.id])+' · '+(x.actual?'발생':'미발생')+'</summary><p>'+e(x.issue)+' 예측 '+pc(x.p)+' · 오차 '+num(x.loss)+'<br>'+e(z.note)+' '+anchor(z)+'</p></details>'}).join(''):'<p>확정 자료가 쌓이면 이곳에 실제 발생 여부와 출처가 표시됩니다.</p>');
  $('audit').innerHTML=table(['지표','기존','결합 모델'],[['브라이어 점수',num(s[1]),num(s[4])],['실제 50건 포착률',pc(old/50),pc(next/50)],['선택 110건 적중률',pc(old/110),pc(next/110)],['2021–25 오차',...audit.late.map(num)]])+'<p>브라이어 점수는 확률과 실제 결과(0·1)의 제곱 차이 평균으로 낮을수록 좋습니다. 결합 모델의 상대 오차 감소는 '+((1-s[4]/s[1])*100).toFixed(2)+'%입니다. 최근 추세 단독이 이 표본에서 가장 낮은 오차를 기록했습니다. 유형별로 악화된 경우도 있어 개선을 단정할 수 없습니다.</p><details><summary>모델별 오차와 다음 예측 가중치</summary>'+table(['모형','오차','가중치'],['단순 빈도','기존 계절','최근 추세','금리 상태','결합'].map((l,i)=>[l,num(s[i]),i===4?'—':pc(audit.weights[i])]))+'</details><details><summary>유형별 오차 비교</summary>'+table(['사건','기존','결합'],audit.types.map((r,i)=>[events[i].name,...r.map(num)]))+'</details><details><summary>연도별 포착 건수</summary><p>동점에 남은 자리를 균등 배분했습니다.</p>'+table(['연도','실제','기존','결합'],audit.rows.map(r=>[r[0],r[1],r[2].toFixed(2),r[3].toFixed(2)]))+'</details>';
 }
-Promise.all(['wes/state.json','wes/evidence.json','wes/verified.json'].map(path=>fetch(path,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}))).then(([state,records,verified])=>{db=records;db.verified=verified;start(state)}).catch(err=>{$('stamp').textContent='최신 자료를 읽지 못했습니다. 위 초기 기록을 확인하세요.';console.error(err)})
+Promise.all(['wes/state.json','wes/evidence.json','wes/verified.json?v=32','wes/world.json?v=32'].map(path=>fetch(path,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}))).then(([state,records,verified,panel])=>{db=records;db.panel=panel;db.verified=verified;start(state)}).catch(err=>{$('stamp').textContent='최신 자료를 읽지 못했습니다. 위 초기 기록을 확인하세요.';console.error(err)})
 </script></body></html>
