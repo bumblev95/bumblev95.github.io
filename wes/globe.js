@@ -44,7 +44,7 @@ function globe(names,selectCountry){
  }).catch(()=>{c.hidden=true});
  return i=>{active=i;if(i>=0)[lon,lat]=places[i];else{lon=-104;lat=32}update()}
 }
-function calendarView(index){
+function calendarView(index,country){
  const fed=[27,0,17,28,0,9,28,0,15,27,17,0],boc=[27,0,3,28,0,2,21,0,8,27,0,8];
  let dates=[[fed[index],'미국 FOMC 회의 종료','https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'],[boc[index],'캐나다 기준금리 발표','https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/']];
  const add=(d,t,url)=>dates.push([d,t,url]);
@@ -52,6 +52,7 @@ function calendarView(index){
  if(index===2)add(15,'NVIDIA GTC 개막','https://www.nvidia.com/gtc/faq/');
  if(index===3)for(let d of [11,25])add(d,d===11?'프랑스 대선 1차':'프랑스 대선 결선 예정','https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees');
  if(index===6)add(25,'여자 월드컵 결승','https://gpcustomersupportfwwc2027.tickets.fifa.com/hc/en-gb/articles/38858740996509-3-When-and-where-will-the-opening-match-and-the-final-match-of-the-FIFA-Women-s-World-Cup-Brazil-2027-be-held');
+ if(country===25)add([14,25,0,9,27,0,15,26,0,15,25,0][index],'한국은행 금리 결정 회의','https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&pYear=2027');
  dates=dates.filter(x=>x[0]).sort((a,b)=>a[0]-b[0]);
  const days=new Date(2027,index+1,0).getDate();
  let elements=[...'일월화수목금토'].map(x=>'<span>'+x+'</span>').join('')+'<span></span>'.repeat(new Date(2027,index,1).getDay());
