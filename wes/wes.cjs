@@ -45,10 +45,11 @@ const day=d=>Date.parse(d)/86400000;
 const assert=(b,msg)=>{if(!b)throw Error(msg)};
 const cap=x=>Math.max(.00001,Math.min(.99999,x));
 const round=x=>Math.round(x*1e6)/1e6;
+const ratingHistory={"0": 0.0188746, "1": 0.0105412, "2": 0.0230412, "3": 0.0438746, "4": 0.0772079, "5": 0.0313746, "6": 0.0313746, "7": 0.0522079, "8": 0.0063746, "9": 0.0480412, "10": 0.0438746, "11": 0.0105412, "12": 0.0980412, "14": 0.0647079, "15": 0.0272079, "17": 0.0772079, "18": 0.0563746, "19": 0.0355412, "20": 0.0105412, "21": 0.0313746, "22": 0.0188746, "23": 0.0147079, "24": 0.0272079, "25": 0.0063746, "26": 0.0063746, "27": 0.0063746, "28": 0.0063746, "29": 0.0063746};
 function catalog(extra){
  let list=cfg.core.map(([name,rule,group],i)=>({id:'w'+i,name,rule,group,kind:i<6?'기록':'가정'}));
  cfg.countries.forEach((country,i)=>cfg.groups.forEach(([name,rule,group,prior],j)=>{
- list.push({id:'c'+i+'-'+j,name:country+' · '+name,rule,group,prior,kind:'가정'})
+ list.push({id:'c'+i+'-'+j,name:country+' · '+name,rule,group,prior:j===7?(ratingHistory[i]??prior):prior,kind:j===7&&ratingHistory[i]?'등급 기록':'가정'})
  }));
  return list.concat(extra)
 }
