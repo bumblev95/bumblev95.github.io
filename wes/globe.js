@@ -48,6 +48,11 @@ function calendarView(index,country){
  const fed=[27,0,17,28,0,9,28,0,15,27,17,0],boc=[27,0,3,28,0,2,21,0,8,27,0,8];
  let dates=[[fed[index],'미국 FOMC 회의 종료','https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'],[boc[index],'캐나다 기준금리 발표','https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/']];
  const add=(d,t,url)=>dates.push([d,t,url]);
+ const calendarEntries=[[2,[0,0,0,0,0,6],"연방 하원 선거","https://ine.mx/voto-y-elecciones/elecciones-2027/"],[19,[16,6],"대통령·국회의원 선거","https://www.inecnigeria.org/elections/calendar/"],[3,[27,0,17,28,0,16,0,4,22,27,0,8],"브라질 통화정책회의","https://bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=45452&tipo=Comunicado"],[6,[0,4,18,29,0,17,29,0,16,0,4,16],"영란은행 회의 예정","https://www.bankofengland.co.uk/news/2025/december/monetary-policy-committee-dates-for-2027"],[14,[21,0,18,22,0,10,22,0,16,21,0,16],"튀르키예 통화정책회의","https://www.tcmb.gov.tr/wps/wcm/connect/ba317f3e-6ada-4796-9a82-cfdd87a06513/2027_Para_Politikas%C4%B1_Metni_EN.pdf?MOD=AJPERES#page=9"],[15,[4,22,0,5,24,0,5,18,27,0,22,0],"이스라엘 금리 발표","https://www.boi.org.il/en/bank-of-israel/interest-rate-announcement-dates-2027-2028/"],[24,[22,0,18,28,0,11,22,0,22,29,0,17],"일본은행 회의 종료","https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"],[29,[0,9,23,0,4,22,0,10,28,0,2,14],"호주 통화정책회의","https://www.rba.gov.au/schedules-events/board-meeting-schedules.html"],[7,[0,4,18,29,0,10,22,0,9,28,0,16],"ECB 통화정책회의","https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"]];
+ for(const [c,days,label,u] of calendarEntries){
+ if(c!==country&&!(c===7&&[8,9,10].includes(country)))continue;
+ if(days[index])add(days[index],c===19&&index===1?'주지사·주의회 선거':label,u)
+ }
  if(index===1||index===7)add(index===1?6:2,index===1?'금환일식 · UTC':'개기일식 · UTC','https://eclipse.gsfc.nasa.gov/OH/OH2027.html');
  if(index===2)add(15,'NVIDIA GTC 개막','https://www.nvidia.com/gtc/faq/');
  if(index===3)for(let d of [11,25])add(d,d===11?'프랑스 대선 1차':'프랑스 대선 결선 예정','https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees');
