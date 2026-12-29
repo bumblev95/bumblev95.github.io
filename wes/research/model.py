@@ -36,7 +36,7 @@ def vals(y,dt,start,first,kind):
    if kind=='r' and k==13 and yr>2022:continue
    hits=[d for d in v if d in train];h=len(hits)
    g=sums[k.split('-')[-1] if kind=='n' else 'all']
-   globalrate=(sum(g)+.5)/(n*len(g)+1)
+   globalrate=(sum(g)+.5)/(n*len(g)+1-(sum(d>=202204 for d in train) if kind=="r" else 0))
    local=(h+.5)/(n+1)
    shrink=(h+48*globalrate)/(n+48)
    recent=(sum(0.80**(yr-1-d//100) for d in hits)+18*globalrate)/(sum(.8**(yr-1-d//100) for d in train)+18)
