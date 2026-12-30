@@ -147,7 +147,7 @@
       "patch": "1.0.x",
       "window": "1.0.1 report",
       "evidence": "Sale",
-      "note": "Seller describes a same-day 50 div sale. Base cost unknown. The 170% physical and +4 levels were already present.",
+      "note": "Seller describes a same-day 50 div sale. Base cost unknown. The 170% physical and +4 levels were already present.\n\nAnother report describes 49 div for a Purify-on-kill two-handed sword with +4 melee and increased physical damage after Greater Essence of Abrasion. The buy price is unknown. Do not assume independent sales or reuse either price as a quote. https://www.reddit.com/r/PathOfExile2/comments/1yvv17q/",
       "steps": [
         "Find an eligible magic two-hander with +4 melee and strong increased physical damage. Check the underlying item value.",
         "Preview Greater Essence of Abrasion. Verify the new damage modifier fits and will not displace the core stats.",
@@ -198,7 +198,7 @@
       "patch": "1.0.x",
       "window": "1.0.1 report",
       "evidence": "Sale",
-      "note": "Seller explicitly reports 60 div on a half-finished Gold Ring. No matching cost. Do not use costs from the separate 170 div question.",
+      "note": "Seller explicitly reports 60 div on a half-finished Gold Ring. No matching cost. Do not use costs from the separate 170 div question.\n\nA separate dropped ring reportedly sold unchanged at 250 div. Compare selling four-mod items before adding anything. Not a crafted sale or price benchmark. https://www.reddit.com/r/pathofexile2crafting/comments/1yu0r0n/",
       "steps": [
         "Inspect partly complete Gold Rings with useful mana stats. Compare rarity and open prefixes before paying.",
         "Check which existing suffixes matter. Budget remaining prefixes independently. Exact materials were not given.",
@@ -232,7 +232,7 @@
       "patch": "1.0.x",
       "window": "1.0.1 report",
       "evidence": "Sale",
-      "note": "Six pairs sold. The reported 70 div is ambiguous between per pair and total. No margin inferred.",
+      "note": "Six pairs sold. The reported 70 div is ambiguous between per pair and total. No margin inferred.\n\nRescue candidate only. On rare boots with exactly one expendable, removable prefix and valuable suffixes, check crafting eligibility, then Omen of Sinistral Crystallisation and Essence of Hysteria for 30% movement speed. No matched sale for this swap.",
       "steps": [
         "Check uncorrupted two-socket bases. The thread suggests Perfect Transmutation, Augmentation and Regal in sequence where eligible.",
         "Inspect suffixes and preserve room for a prefix reveal. Look for movement speed or life.",
@@ -296,7 +296,7 @@
       "title": "Bloodstone · +3 melee & Spirit",
       "url": "https://www.reddit.com/r/pathofexile2crafting/comments/1ys4w19/",
       "period": "2026-12",
-      "note": "~50–60 div cost, ~150–300+ received per item across roughly ten sales. Fracture misses resold. No matched batch totals.",
+      "note": "~50–60 div cost, ~150–300+ received per item across roughly ten sales. Fracture misses resold. No matched batch totals.\n\nSeparate low-cost route only. A compatible magic +3 melee amulet without explicit life can receive 100–119 life via Greater Essence of the Body. This does not produce Spirit. No confirmed margin for this route.",
       "steps": [
         "Look for ilvl 82 rare Bloodstone with +3 melee and five mods. Price a pre-fractured alternative first.",
         "Remove one mod only if you can lose +3. At four eligible mods, attempt a fracture. Record all misses and any actual resale separately.",
