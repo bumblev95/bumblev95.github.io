@@ -1,0 +1,218 @@
+{
+  "updated": "2026-12-30",
+  "items": [
+    {
+      "id": "blood",
+      "slot": "Amulet",
+      "title": "Bloodstone · +3 melee & Spirit",
+      "url": "https://www.reddit.com/r/pathofexile2crafting/comments/1ys4w19/",
+      "period": "2026-12",
+      "note": "~50–60 div cost, ~150–300+ received per item across roughly ten sales. Fracture misses resold. No matched batch totals.",
+      "steps": [
+        "Look for ilvl 82 rare Bloodstone with +3 melee and five mods. Price a pre-fractured alternative first.",
+        "Remove one mod only if you can lose +3. At four eligible mods, attempt a fracture. Record all misses and any actual resale separately.",
+        "On locked +3, isolate it and roll for T1 Spirit. Cap Chaos spend. Reprice a strong life alternative instead of rolling over it.",
+        "Check available slots before catalyst and targeted Exalt steps for life and useful attributes. Stop if further quality costs exceed the premium."
+      ]
+    },
+    {
+      "id": "sword",
+      "slot": "Weapon",
+      "title": "Physical sword · socket finish",
+      "url": "https://www.reddit.com/r/pathofexile2crafting/comments/1ytp43u/",
+      "period": "2026-12",
+      "note": "Seller reports 2–3 div gains each early in league. No paired totals.",
+      "steps": [
+        "Compare physical DPS at the same attack speed. Find an unsocketed sword without Battle, below finished peers.",
+        "Check socket capacity and Battle eligibility. Add sockets and Iron Runes, then recalculate physical DPS.",
+        "Consider Battle only if the replacement risk is acceptable. Price before risking an open prefix on desecration."
+      ]
+    },
+    {
+      "id": "gem",
+      "slot": "Gem",
+      "title": "Skill gems · batch corruption",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yufyjh/",
+      "period": "2026-12",
+      "note": "Seller reports over 2 mirrors in sales and about 0.7 mirror profit. Exact totals unavailable.",
+      "steps": [
+        "Compare prices for a popular skill at normal and +1 levels. Include uncut gems and failed attempts in your budget.",
+        "Seller prepared quality with four Gemcutters and used a Perfect Jeweller before one Vaal per eligible gem.",
+        "Inspect each corruption. Only pay to upgrade useful +1 hits if supported. Record all failures and count only paid sales."
+      ]
+    },
+    {
+      "id": "helm",
+      "slot": "Helmet",
+      "title": "Energy Shield · prefix finish",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yucros/",
+      "period": "2026-12",
+      "note": "Seller reports building starting capital this way. No per-item margin disclosed.",
+      "steps": [
+        "Compare helmets with equal sockets and quality. Find a cheap rare with flat or increased ES and a free prefix.",
+        "Verify the missing ES group. Check Expansive Alloy eligibility, or consider one Greater Exalt with full suffixes.",
+        "Compare resulting ES to market thresholds. Sell misses cheaply rather than chasing costly removal."
+      ]
+    },
+    {
+      "id": "sapphire",
+      "slot": "Jewel",
+      "title": "Sapphire · 40 reveals",
+      "url": "https://www.youtube.com/watch?v=iGWd_KQy0RY",
+      "period": "Archive",
+      "note": "About 3 div spent on all 40 bases and materials. Eight sold at 1 and one at 5. Remaining 31 counted at zero. Approximate seller figures.",
+      "steps": [
+        "Compare popular two-mod Sapphire combinations. Budget all bases, bones and omens up front.",
+        "Check current eligibility before buying. Apply the compatible bone and reveal choices at the Well, keeping aligned modifiers.",
+        "Price strong combinations separately. Track actual receipts and count every attempt, including unsold jewels."
+      ],
+      "cost": 3,
+      "sales": 13,
+      "lossesIncluded": true,
+      "approx": true
+    },
+    {
+      "id": "thunder",
+      "slot": "Gloves",
+      "title": "Thunderfist · third socket",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1oyofel/",
+      "period": "Archive",
+      "note": "Reported 150–200 div profit per hit, 15–30 per base. Batch losses undisclosed.",
+      "steps": [
+        "Compare exceptional two-socket uncorrupted pairs with three-socket sales. Verify the corruption outcome is still possible.",
+        "Budget a full loss and stop after the preset number of attempts. Corrupt each eligible pair once.",
+        "Group by final socket count. Include destroyed and unsold pairs when checking cash return."
+      ]
+    },
+    {
+      "id": "maligaro",
+      "slot": "Gloves",
+      "title": "Maligaro · socket premium",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1oyofel/",
+      "period": "Archive",
+      "note": "Reported 75–125 div profit per three-socket hit. Failure count missing.",
+      "steps": [
+        "Compare identical unique rolls across socket counts. Check current corruption rules and buyer volume.",
+        "Buy only eligible uncorrupted gloves within a loss cap. Attempt one corruption per pair.",
+        "Record all non-hits at zero until sold. Avoid scaling from one successful outcome."
+      ]
+    },
+    {
+      "id": "esboots",
+      "slot": "Boots",
+      "title": "Energy Shield · fractured base",
+      "url": "https://www.youtube.com/watch?v=6stZHzY_3b0",
+      "period": "Archive",
+      "note": "Creator reports profit and two sales at 150 and 400 div. Costs not disclosed.",
+      "steps": [
+        "Compare fractured resistance and fractured prefix bases. Check the pinned correction before spending.",
+        "Follow the matching video branch, resistance at 0:00 or prefix at 3:17. Verify current modifier pools first.",
+        "Reprice movement speed, ES and remaining resists together. Avoid paying for a final roll that adds little value."
+      ]
+    },
+    {
+      "id": "sandals",
+      "slot": "Boots",
+      "title": "Sandals · movement speed",
+      "url": "https://www.youtube.com/watch?v=L9UraqtWqoM",
+      "period": "Archive",
+      "note": "Creator reports 20 div sales and one for 75. Total attempts missing.",
+      "steps": [
+        "Look for magic 35% movement speed sandals with a useful resistance. Compare similar finished pairs.",
+        "Check compatible resistance or rarity essence options. Protect speed and inspect suffixes after each change.",
+        "The historical finish used Horror for socket effect. Verify current behavior and replacement risk before spending."
+      ]
+    },
+    {
+      "id": "strength",
+      "slot": "Ring",
+      "title": "Strength · caster rarity",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1o9g4p4/",
+      "period": "Archive",
+      "note": "Earlier T1 sales 135–150 div, last 70. Failed crafts reportedly covered costs. Seller says margin faded.",
+      "steps": [
+        "Check demand for cast speed, rarity and life. Skip if there is no premium over the unfinished ring.",
+        "Inspect affix groups and remaining slots. Historical method targeted life and full-ES spell damage before the last roll.",
+        "Price strength and chaos resistance outcomes separately. Avoid expensive recovery when the market has fallen."
+      ]
+    },
+    {
+      "id": "rattle",
+      "slot": "Weapon",
+      "title": "Rattling sceptre · minions",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1q6o84c/",
+      "period": "Archive",
+      "note": "Early sales 1–2 div, base 5–20 ex plus 1 ex essence. Historical exchange rate unavailable.",
+      "steps": [
+        "Compare +2 minion levels with Spirit on eligible magic sceptres.",
+        "Check that the minion damage essence can be applied without losing the key stats. Use it once.",
+        "Convert all costs at the same exchange rate. Stop if the early-league premium has gone."
+      ]
+    },
+    {
+      "id": "hybrid",
+      "slot": "Body armour",
+      "title": "Evasion & ES · rune finish",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1q6o84c/",
+      "period": "Archive",
+      "note": "Seller reports about 30 chest sales averaging 3–5 div. Costs incomplete.",
+      "steps": [
+        "Compare equal quality hybrid chests with and without socketed defence runes.",
+        "Check socket count and calculate finished defences before purchase. Add compatible runes if both stats justify the cost.",
+        "Recheck against equivalent finished pairs and list. Count the purchase price even on unsold armour."
+      ]
+    },
+    {
+      "id": "solar",
+      "slot": "Amulet",
+      "title": "Solar · spell levels",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1q6cy9d/",
+      "period": "Archive",
+      "note": "Author reports a 288 div sale and several smaller sales. 22 div starting base excludes failures and other inputs.",
+      "steps": [
+        "Find an uncorrupted, unsanctified, unfractured +3 spell Solar and a mana donor. Verify recombination rules.",
+        "Budget for losing both. If recombination succeeds, check Perfect Exalt and prefix desecration eligibility before fracture.",
+        "Price a locked +3 as-is. On a miss, compare rescue costs with current value before spending on further reveals."
+      ]
+    },
+    {
+      "id": "upgrade",
+      "slot": "Gem",
+      "title": "Corrupted +1 · level upgrade",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1q6o84c/",
+      "period": "Archive",
+      "note": "Reported 2–5 div gain per upgrade. No batch totals.",
+      "steps": [
+        "Compare cheap corrupted +1 level 18–19 gems with finished level 21 versions of the same skill.",
+        "Confirm the current client allows upgrading the corrupted gem with an uncut level 20. Include that gem in cost.",
+        "Upgrade only eligible gems. Stop if finished prices no longer cover both purchases."
+      ]
+    },
+    {
+      "id": "attack",
+      "slot": "Ring",
+      "title": "Double rarity · attack prefix",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1q6o84c/",
+      "period": "Archive",
+      "note": "Seller mentions 200 div in sales. Number of rings and costs unspecified.",
+      "steps": [
+        "Find double rarity rings with a free prefix. Compare attack variants of similar rarity.",
+        "Check available prefix groups and catalyst interaction. Consider a compatible desecration or targeted roll within a fixed cap.",
+        "Check whether the attack roll fits current buyers. Sell the rarity base if recovery is too costly."
+      ]
+    },
+    {
+      "id": "bow",
+      "slot": "Weapon",
+      "title": "Obliterator · physical runes",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1q6o84c/",
+      "period": "Archive",
+      "note": "Seller describes buying around 15 div and selling for 30. Rune and reroll costs missing.",
+      "steps": [
+        "Compare crit bows with low rolled T3 flat physical damage and non-physical runes.",
+        "Estimate DPS after replacing the runes. Verify socket restrictions and pay only if conservative resale covers the change.",
+        "Check all ranges before risking a Divine. Record every reroll and avoid pricing from the best outcome."
+      ]
+    }
+  ]
+}
