@@ -2,6 +2,286 @@
   "updated": "2026-12-30",
   "items": [
     {
+      "id": "proj2",
+      "slot": "Gloves",
+      "title": "+2 projectile skills",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yuiz3w/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Batch",
+      "note": "Seller reports ~120 div total input and ~500 div received this league. Batch count and individual misses undisclosed. No value assigned to retained items.",
+      "steps": [
+        "Check that the glove base and rune allow +2 projectile skills. Inspect the suffix pool before buying. Set a maximum Chaos budget for all pairs.",
+        "Seller rerolled for +2 using Chaos Orbs. Stop on +2 and check open slots before spending more. Do not reroll a valuable alternative blindly.",
+        "Seller finished with Perfect Exalted Orbs. Reprice after each hit. Count all pairs and failed rolls in the same batch."
+      ],
+      "cost": 120,
+      "sales": 500,
+      "approx": true,
+      "lossesIncluded": true
+    },
+    {
+      "id": "finish20",
+      "slot": "Mixed",
+      "title": "Unfinished gear · 20 sales",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yuiz3w/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Batch",
+      "note": "Seller reports about 20 items, around 300 div received and at most 30 div total. Cost ceiling and rounded proceeds. Item mix unspecified.",
+      "steps": [
+        "Compare unfinished rares with two valuable existing stats against finished equivalents. Record base cost even on failures.",
+        "Use only compatible essence, Exalt or desecration options. The seller also used reforging. No exact per-item recipe disclosed.",
+        "Track every purchase and failed reforge. The reported result applies to the batch, never to a single base."
+      ],
+      "cost": 30,
+      "sales": 300,
+      "approx": true,
+      "lossesIncluded": true,
+      "costCeiling": true
+    },
+    {
+      "id": "earlyamu",
+      "slot": "Amulet",
+      "title": "Early league amulets",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yuiz3w/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Profit",
+      "note": "Seller reports 10–20 div each and completed sales at 25–100 div starting early this league. Missing batch totals and exact mods.",
+      "steps": [
+        "This is a sales report only. The author did not identify the exact new currency or base.",
+        "Check the finished market before committing. Do not treat the price spread as a repeatable recipe."
+      ]
+    },
+    {
+      "id": "exp340",
+      "slot": "Tablet",
+      "title": "Expedition · 340 tablets",
+      "url": "https://www.youtube.com/watch?v=oeQmOsWNpFM",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Profit",
+      "note": "Creator reports about 60 div profit on 340 leftover tablets. Actual sales segment at 7:54. No full input ledger.",
+      "steps": [
+        "Compare selling the tablets unrolled with the cost of rolling. Record the value of farmed tablets as an input.",
+        "Follow the four-step demonstration at 0:39. At 2:36 compare the modifier combinations before spending more.",
+        "Use the 6:04 section for poor rolls. At 7:54 compare paid sales with total costs. Never count stock as receipts."
+      ]
+    },
+    {
+      "id": "rubyatk",
+      "slot": "Jewel",
+      "title": "Ruby · attack prefix",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yts8r8/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Profit",
+      "note": "Seller paid 3 Chaos per base and repeatedly sold for 6–9 div, then reported a fall to 1 div. Seller describes a 50% chance. Liquid price missing.",
+      "steps": [
+        "Look for a rare Ruby with sword damage, warcry speed and stun buildup. Confirm the replaceable prefix and current eligibility.",
+        "Check Liquid Paranoia. Attack damage is the crafted prefix. Verify the removal pool before trying. The 50% is a seller assumption only.",
+        "Reprice surviving jewels without corruption. A drop to 1 div can erase the margin. Do not combine with the separate corruption result."
+      ]
+    },
+    {
+      "id": "rubyblood",
+      "slot": "Jewel",
+      "title": "Ruby · corrupted blood immunity",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yts8r8/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Sale",
+      "note": "One 60 div sale during stronger demand. Same seller as the attack Ruby. Total Vaal misses unknown. Do not add this sale to that strategy.",
+      "steps": [
+        "Compare the uncorrupted resale value with the risk of losing the jewel. Check current corruption outcomes.",
+        "The seller corrupted Rubies hoping for corrupted blood immunity. Limit attempts before starting.",
+        "Record all non-hits and receipts separately. One jackpot is insufficient to estimate probability."
+      ]
+    },
+    {
+      "id": "great22",
+      "slot": "Weapon",
+      "title": "Ground-drop greatsword",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yuiz3w/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Sale",
+      "note": "Seller used roughly 20 Chaos worth of materials and reports a 22 div sale. Base opportunity cost, number of failed swords and exact mix unknown.",
+      "steps": [
+        "Price the unmodified drop first. The seller discusses Perfect Transmutation and Augmentation on eligible bases.",
+        "Check Mark of the Abyss and bone compatibility after each change. The exact successful sequence was not published.",
+        "Compare the current sword against similar DPS and skill levels. Stop once another try exceeds the margin."
+      ]
+    },
+    {
+      "id": "twohand",
+      "slot": "Weapon",
+      "title": "Two-handed · +4 melee",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yuiz3w/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Sale",
+      "note": "Seller describes a same-day 50 div sale. Base cost unknown. The 170% physical and +4 levels were already present.",
+      "steps": [
+        "Find an eligible magic two-hander with +4 melee and strong increased physical damage. Check the underlying item value.",
+        "Preview Greater Essence of Abrasion. Verify the new damage modifier fits and will not displace the core stats.",
+        "Compare final physical DPS to a similar weapon with matching skill levels. Include base value in costs."
+      ]
+    },
+    {
+      "id": "dueling",
+      "slot": "Weapon",
+      "title": "Exceptional Duelling Wand",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yucros/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Profit",
+      "note": "Seller confirms 400 div sale. Described 50–150 div costs across high-end sales and a separate 125 div fracture loss. Exact matching total unavailable.",
+      "steps": [
+        "Seller switched to fractured +4 elemental spell bases with two sockets. Compare that cost against making the fracture yourself.",
+        "Roll critical chance with a cap. Verify Astrid’s Creativity and crafted limits before attempting cast speed and hybrid +1 spell alloys.",
+        "Check the prefix pool before a Perfect Exalt and consider a suffix reveal. Count every unsuccessful fracture in your budget."
+      ]
+    },
+    {
+      "id": "focus300",
+      "slot": "Focus",
+      "title": "Spell crit & energy shield",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yucros/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Profit",
+      "note": "Seller confirmed sold focus in reply to 300 div question. Amount comes from the thread. High-end crafts described at 50–150 div, not matched individually.",
+      "steps": [
+        "Compare buying a locked +1 spell base against fracturing on four eligible mods. Budget for failed bases.",
+        "Seller isolated +1, rolled critical chance and added cast speed. Compare the last suffix as a reveal or Perfect Exalt.",
+        "Price more spell damage and ES together. Seller warns prefix rescue alone can consume 30–50 div."
+      ]
+    },
+    {
+      "id": "managold",
+      "slot": "Ring",
+      "title": "Mana stacking Gold Ring",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yucros/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Sale",
+      "note": "Seller explicitly reports 60 div on a half-finished Gold Ring. No matching cost. Do not use costs from the separate 170 div question.",
+      "steps": [
+        "Inspect partly complete Gold Rings with useful mana stats. Compare rarity and open prefixes before paying.",
+        "Check which existing suffixes matter. Budget remaining prefixes independently. Exact materials were not given.",
+        "Compare actual mana and remaining utility to similar rings before a final gamble."
+      ]
+    },
+    {
+      "id": "cheststr",
+      "slot": "Body armour",
+      "title": "Strength · six T1 targets",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yuz35x/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Profit",
+      "note": "Seller reports earlier league sales within hours on listings above 300 div. Only final reroll spend of 15–30 per piece is stated. Receipt amount unknown.",
+      "steps": [
+        "Check flat and increased armour and life with two resists and the reported elemental mitigation stat. No full crafting sequence provided.",
+        "Compare the premium for higher rolls on matching items. The 15–30 div was a finishing budget only.",
+        "Keep the reroll spend below the likely premium. Check competing listings before committing."
+      ]
+    },
+    {
+      "id": "boots6",
+      "slot": "Boots",
+      "title": "Two sockets · movement speed",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yw2mcf/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Sale",
+      "note": "Six pairs sold. The reported 70 div is ambiguous between per pair and total. No margin inferred.",
+      "steps": [
+        "Check uncorrupted two-socket bases. The thread suggests Perfect Transmutation, Augmentation and Regal in sequence where eligible.",
+        "Inspect suffixes and preserve room for a prefix reveal. Look for movement speed or life.",
+        "Verify Hysteria eligibility if speed is absent. Reprice before any destructive change or corruption."
+      ]
+    },
+    {
+      "id": "charm9",
+      "slot": "Charm",
+      "title": "Ruby Charm · ilvl 79+",
+      "url": "https://www.youtube.com/watch?v=WhdfjOR-d0o",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Sale",
+      "note": "Creator reports one 9 div sale. No failure total or matching modifiers disclosed.",
+      "steps": [
+        "Compare item level 79+ Ruby Charms and decide which modifier pairs have buyers.",
+        "Seller used Perfect Transmutation and Perfect Augmentation. Inspect the first modifier before adding the second.",
+        "Keep sellable pairs. For unwanted results check 3-to-1 reforge eligibility. Count every consumed base."
+      ]
+    },
+    {
+      "id": "dagger7",
+      "slot": "Weapon",
+      "title": "Physical dagger · Haste",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yucros/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Sale",
+      "note": "Commenter reports a 7 div sale. No matched total cost. Do not borrow another player's 6–7 div estimate.",
+      "steps": [
+        "Look for a compatible dagger with physical damage or melee levels. Check the price of the base.",
+        "Apply Greater Essence of Haste only if eligible. Check the Jawbone pool and reveal before committing more.",
+        "On a useful result, consider up to two Greater Exalts one at a time. Price misses separately."
+      ]
+    },
+    {
+      "id": "wandslow",
+      "slot": "Weapon",
+      "title": "Early caster wands",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yucros/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "window": "1.0.1 report",
+      "evidence": "Sale",
+      "note": "Seller reports early wand sales at 20–30 div each. Specific stats and costs not disclosed. Separate from the 400 div wand.",
+      "steps": [
+        "Check the current spread between unfinished and finished caster wands.",
+        "Compare spell levels, cast speed and critical chance. The seller did not document these early rolls.",
+        "Avoid applying the expensive exceptional wand route to these prices."
+      ]
+    },
+    {
       "id": "blood",
       "slot": "Amulet",
       "title": "Bloodstone · +3 melee & Spirit",
@@ -13,7 +293,11 @@
         "Remove one mod only if you can lose +3. At four eligible mods, attempt a fracture. Record all misses and any actual resale separately.",
         "On locked +3, isolate it and roll for T1 Spirit. Cap Chaos spend. Reprice a strong life alternative instead of rolling over it.",
         "Check available slots before catalyst and targeted Exalt steps for life and useful attributes. Stop if further quality costs exceed the premium."
-      ]
+      ],
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "evidence": "Profit",
+      "window": "Patch transition"
     },
     {
       "id": "sword",
@@ -26,7 +310,11 @@
         "Compare physical DPS at the same attack speed. Find an unsocketed sword without Battle, below finished peers.",
         "Check socket capacity and Battle eligibility. Add sockets and Iron Runes, then recalculate physical DPS.",
         "Consider Battle only if the replacement risk is acceptable. Price before risking an open prefix on desecration."
-      ]
+      ],
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "evidence": "Profit",
+      "window": "1.0.1 report"
     },
     {
       "id": "gem",
@@ -39,7 +327,11 @@
         "Compare prices for a popular skill at normal and +1 levels. Include uncut gems and failed attempts in your budget.",
         "Seller prepared quality with four Gemcutters and used a Perfect Jeweller before one Vaal per eligible gem.",
         "Inspect each corruption. Only pay to upgrade useful +1 hits if supported. Record all failures and count only paid sales."
-      ]
+      ],
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "evidence": "Profit",
+      "window": "1.0.1 report"
     },
     {
       "id": "helm",
@@ -52,7 +344,11 @@
         "Compare helmets with equal sockets and quality. Find a cheap rare with flat or increased ES and a free prefix.",
         "Verify the missing ES group. Check Expansive Alloy eligibility, or consider one Greater Exalt with full suffixes.",
         "Compare resulting ES to market thresholds. Sell misses cheaply rather than chasing costly removal."
-      ]
+      ],
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.x",
+      "evidence": "Profit",
+      "window": "1.0.1 report"
     },
     {
       "id": "sapphire",
@@ -60,7 +356,7 @@
       "title": "Sapphire · 40 reveals",
       "url": "https://www.youtube.com/watch?v=iGWd_KQy0RY",
       "period": "Archive",
-      "note": "About 3 div spent on all 40 bases and materials. Eight sold at 1 and one at 5. Remaining 31 counted at zero. Approximate seller figures.",
+      "note": "About 3 div spent on all 40 bases and materials. Eight sold at 1 and one at 5. Remaining 31 counted at zero. Approximate seller figures. Historical ROI ~333%, excluded from current rankings.",
       "steps": [
         "Compare popular two-mod Sapphire combinations. Budget all bases, bones and omens up front.",
         "Check current eligibility before buying. Apply the compatible bone and reveal choices at the Well, keeping aligned modifiers.",
@@ -68,8 +364,11 @@
       ],
       "cost": 3,
       "sales": 13,
-      "lossesIncluded": true,
-      "approx": true
+      "approx": true,
+      "league": "Rise of the Abyssal",
+      "patch": "0.3",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "thunder",
@@ -82,7 +381,11 @@
         "Compare exceptional two-socket uncorrupted pairs with three-socket sales. Verify the corruption outcome is still possible.",
         "Budget a full loss and stop after the preset number of attempts. Corrupt each eligible pair once.",
         "Group by final socket count. Include destroyed and unsold pairs when checking cash return."
-      ]
+      ],
+      "league": "Rise of the Abyssal",
+      "patch": "0.3",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "maligaro",
@@ -95,7 +398,11 @@
         "Compare identical unique rolls across socket counts. Check current corruption rules and buyer volume.",
         "Buy only eligible uncorrupted gloves within a loss cap. Attempt one corruption per pair.",
         "Record all non-hits at zero until sold. Avoid scaling from one successful outcome."
-      ]
+      ],
+      "league": "Rise of the Abyssal",
+      "patch": "0.3",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "esboots",
@@ -108,7 +415,11 @@
         "Compare fractured resistance and fractured prefix bases. Check the pinned correction before spending.",
         "Follow the matching video branch, resistance at 0:00 or prefix at 3:17. Verify current modifier pools first.",
         "Reprice movement speed, ES and remaining resists together. Avoid paying for a final roll that adds little value."
-      ]
+      ],
+      "league": "Runes of Aldur",
+      "patch": "0.5",
+      "evidence": "Archive",
+      "window": "Video patch"
     },
     {
       "id": "sandals",
@@ -121,7 +432,11 @@
         "Look for magic 35% movement speed sandals with a useful resistance. Compare similar finished pairs.",
         "Check compatible resistance or rarity essence options. Protect speed and inspect suffixes after each change.",
         "The historical finish used Horror for socket effect. Verify current behavior and replacement risk before spending."
-      ]
+      ],
+      "league": "Fate of the Vaal",
+      "patch": "0.4",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "strength",
@@ -134,7 +449,11 @@
         "Check demand for cast speed, rarity and life. Skip if there is no premium over the unfinished ring.",
         "Inspect affix groups and remaining slots. Historical method targeted life and full-ES spell damage before the last roll.",
         "Price strength and chaos resistance outcomes separately. Avoid expensive recovery when the market has fallen."
-      ]
+      ],
+      "league": "Rise of the Abyssal",
+      "patch": "0.3",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "rattle",
@@ -147,7 +466,11 @@
         "Compare +2 minion levels with Spirit on eligible magic sceptres.",
         "Check that the minion damage essence can be applied without losing the key stats. Use it once.",
         "Convert all costs at the same exchange rate. Stop if the early-league premium has gone."
-      ]
+      ],
+      "league": "Fate of the Vaal",
+      "patch": "0.4",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "hybrid",
@@ -160,7 +483,11 @@
         "Compare equal quality hybrid chests with and without socketed defence runes.",
         "Check socket count and calculate finished defences before purchase. Add compatible runes if both stats justify the cost.",
         "Recheck against equivalent finished pairs and list. Count the purchase price even on unsold armour."
-      ]
+      ],
+      "league": "Fate of the Vaal",
+      "patch": "0.4",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "solar",
@@ -173,7 +500,11 @@
         "Find an uncorrupted, unsanctified, unfractured +3 spell Solar and a mana donor. Verify recombination rules.",
         "Budget for losing both. If recombination succeeds, check Perfect Exalt and prefix desecration eligibility before fracture.",
         "Price a locked +3 as-is. On a miss, compare rescue costs with current value before spending on further reveals."
-      ]
+      ],
+      "league": "Fate of the Vaal",
+      "patch": "0.4",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "upgrade",
@@ -186,7 +517,11 @@
         "Compare cheap corrupted +1 level 18–19 gems with finished level 21 versions of the same skill.",
         "Confirm the current client allows upgrading the corrupted gem with an uncut level 20. Include that gem in cost.",
         "Upgrade only eligible gems. Stop if finished prices no longer cover both purchases."
-      ]
+      ],
+      "league": "Fate of the Vaal",
+      "patch": "0.4",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "attack",
@@ -199,7 +534,11 @@
         "Find double rarity rings with a free prefix. Compare attack variants of similar rarity.",
         "Check available prefix groups and catalyst interaction. Consider a compatible desecration or targeted roll within a fixed cap.",
         "Check whether the attack roll fits current buyers. Sell the rarity base if recovery is too costly."
-      ]
+      ],
+      "league": "Fate of the Vaal",
+      "patch": "0.4",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     },
     {
       "id": "bow",
@@ -212,7 +551,13 @@
         "Compare crit bows with low rolled T3 flat physical damage and non-physical runes.",
         "Estimate DPS after replacing the runes. Verify socket restrictions and pay only if conservative resale covers the change.",
         "Check all ranges before risking a Divine. Record every reroll and avoid pricing from the best outcome."
-      ]
+      ],
+      "league": "Fate of the Vaal",
+      "patch": "0.4",
+      "evidence": "Archive",
+      "window": "Inferred from post era"
     }
-  ]
+  ],
+  "currentLeague": "Conquerors of Wraeclast",
+  "currentPatch": "1.0.1"
 }
