@@ -102,21 +102,35 @@
 </style><link rel="stylesheet" href="wes/y27/forecast.css"></head><body><main>
 <div id="mast"><h1>World Event <i>Simulator</i></h1><a href="/">시장 메인 ↗</a></div>
 <section id="forecast27">
-<style>#country{padding:9px 12px;border-radius:9px;color:#124345;background:#fffdf7;border:1px solid #54867e;min-width:140px;font:inherit;font-size:16px}#discovery{margin:12px 0}#forecast27 .fmore button{color:#ffda85;text-decoration:underline}#forecast27 .fmore a{color:#ffda85}#forecast27 .fp{font-size:18px}#countryline{display:flex;justify-content:space-between;align-items:center;margin:14px 0;gap:6px}#countryline button{border-bottom:1px solid}#forecast27 .fstory summary{cursor:pointer}#forecast27 small{line-height:1.5}</style>
+<style>
+#forecast27 .fmore .newsbox{background:#ffffff0d;padding:14px;border-left:3px solid #efc570;margin:0 0 18px;border-radius:4px}
+#forecast27 .newsbox p{margin:5px 0}
+#forecast27 .newsbox a{font-size:13px;text-decoration:underline}
+#forecast27 .fmore small{color:#ade1d4;font-size:13px;font-weight:700}
+#forecast27 .road{list-style:none;padding:0;margin:9px 0 18px}
+#forecast27 .road li{display:grid;grid-template-columns:44px 1fr;gap:8px;font-size:15px;padding:6px 0;line-height:1.55}
+#forecast27 .road b{color:#ade1d4;border-right:1px solid #ffffff40}
+#forecast27 .road li[aria-current]{color:#ffda85;font-weight:bold}
+#forecast27 details.related{border:1px solid #ffffff38;border-radius:10px;background:transparent;color:inherit;margin:12px 0;padding:0 12px}
+#forecast27 .fstory .related>summary{display:block;padding:12px 0;color:#ffe09e;font-size:14px;font-weight:bold}
+#forecast27 .related summary:before{content:'＋ ';font-size:14px}
+#forecast27 .related[open] summary:before{content:'− '}
+#forecast27 .fmore>button{padding:10px 0}
+#country{padding:9px 12px;border-radius:9px;color:#124345;background:#fffdf7;border:1px solid #54867e;min-width:140px;font:inherit;font-size:16px}#discovery{margin:12px 0}#forecast27 .fmore button{color:#ffda85;text-decoration:underline}#forecast27 .fmore a{color:#ffda85}#forecast27 .fp{font-size:18px}#countryline{display:flex;justify-content:space-between;align-items:center;margin:14px 0;gap:6px}#countryline button{border-bottom:1px solid}#forecast27 .fstory summary{cursor:pointer}#forecast27 small{line-height:1.5}</style>
 <div class="fmeta"><span>2027　/　세계 사건 전망</span><span>2026.12.29 작성 · 3천만 회</span></div>
 <div id="countryline"><select id="country" aria-label="지구본 국가"><option value="-1">전 세계</option></select><button id="maplink">지구본으로 선택 ↓</button></div>
 <div id="fnav" aria-label="2027 월 선택"></div><div id="legend27"><b class="l0">관찰 40% 미만</b><b class="l1">주의 40% 이상</b><b class="l2">경계 60% 이상</b><span>분야 신호 비율 · 개별 사건 확률과 다릅니다</span></div>
 <div class="fmonth" aria-live="polite"></div>
-<p class="fnote">해당 국가와 분야의 보도 신호가 평소 상위 35%에 든 모의 경로의 비율입니다. 카드를 눌러 연결 국가와 판정 기준을 확인하세요.</p>
+<p class="fnote">해당 국가와 분야의 보도 신호가 평소 상위 35%에 든 모의 경로의 비율입니다. 카드를 누르면 기사 원문과 예상한 1~3차 반응, 같은 흐름의 다른 달 예측을 볼 수 있습니다.</p>
 <div id="discovery"><div class="map"><canvas id="globe" aria-label="국가를 선택하는 지구본"></canvas></div><div><h2>다른 나라의 이번 달</h2><p>지구본을 돌려 주황색 점을 눌러 보세요.</p><button id="everywhere">전 세계 보기</button></div></div>
 <details id="yearlist"><summary>선택 지역의 열두 달 한눈에 보기</summary><div></div></details>
 <details id="about27"><summary>어떻게 계산했나요? · 자료와 실행 기록</summary>
-<p>GDELT 사건 자료에서 두 국가가 함께 기록된 기사와 기사 주소의 영문 키워드를 집계했습니다. 카드의 배경은 알자지라의 2026년 하반기 기사 제목을 바탕으로 요약한 참고 자료입니다. 정량 분석은 GDELT를 사용했습니다. 국가별로 같은 기사 주소 끝부분은 하루 한 번 셌습니다. 다른 주소로 전재된 기사와 언어별 편향은 남습니다. 기사 본문이나 정부 확인 여부를 전수 검토하지 않았습니다.</p>
+<p>GDELT 사건 자료에서 두 국가가 함께 기록된 기사와 기사 주소의 영문 키워드를 집계했습니다. 시나리오의 출발점은 2026년 9~12월 알자지라 기사 136건의 제목과 소개문을 보고 정리했습니다. 90건은 12월 보도입니다. 당사자의 주장은 보도된 주장으로 취급합니다. 정량 분석은 GDELT를 사용했습니다. 국가별로 같은 기사 주소 끝부분은 하루 한 번 셌습니다. 다른 주소로 전재된 기사와 언어별 편향은 남습니다. 기사 본문이나 정부 확인 여부를 전수 검토하지 않았습니다.</p>
 <p>2014~2025년 월초 표본에서 한 나라의 분야별 보도 변화와 다른 나라의 다음 달 변화 사이의 관계를 학습했습니다. 2026년 12월의 국가 간 행동 기록에 이 관계를 적용해 직접 연결 72%, 한 나라를 거친 연결 28%로 합쳤습니다. 인과관계는 입증되지 않았습니다.</p>
 <p>2026년 10·11월 월초와 12월 1~28일 표본에 가까운 과거 구간에 가중치를 주고 이후 12개월을 함께 추출했습니다. 30개국을 포함한 연간 경로 3천만 회 중 약 ⅓은 국가끼리 같은 난수 분위수를 공유합니다. 표본 날짜는 입력 파일에서 확인할 수 있습니다. 하반기는 시차가 길어 특히 불확실합니다.</p>
-<p>월별 분야 순위에 지역과 주제 다양성을 반영했습니다. 세계판은 별도로 작성한 사건 후보 중에서, 국가판은 현지 쟁점과 분야별 문구를 조합한 후보 중에서 골랐습니다. 신호가 높아도 구체적인 사건은 빗나갈 수 있습니다. 적중률과 오경보율은 아직 검증 전입니다.</p>
-<p><a href="https://data.gdeltproject.org/events/index.html">GDELT 원자료</a> · <a href="wes/net27/model.json">모의 입력</a> · <a href="wes/net27/run.py">실행 코드</a> · <a href="wes/net27/results.json">실행 결과</a> · <a href="https://github.com/bumblev95/bumblev95.github.io/blob/3bf8901ad57f689681c521a61bef1bdb1e130cb9/world-event-simulator.html">이전 39건 원본</a></p></details>
-</section><script src="wes/net27/board.js"></script>
+<p>이번 개정은 기존 3천만 회 실행 결과를 그대로 사용했습니다. 30개국에서 4개씩 고른 쟁점에 대해 국가 간 반응을 세 단계로 추론하고, 쟁점당 9개 사건을 작성했습니다. 한 흐름의 사건들은 각각 따로 검증하는 가설입니다. 모든 단계가 순서대로 실현될 필요는 없습니다.</p><p>초기 대응은 1~4월, 협상과 조정은 5~8월, 후속 변화는 9~12월에 배치했습니다. 각 구간 안에서는 해당 국가의 분야별 신호와 전개 순서를 함께 고려해 월별로 서로 다른 세 분야를 골랐습니다. 세계판은 이 중 파급효과와 지역 다양성을 고려해 매달 4건을 선별했습니다. 월과 사건은 추정이며 이 버전의 적중률은 아직 검증 전입니다.</p>
+<p><a href="https://data.gdeltproject.org/events/index.html">GDELT 원자료</a> · <a href="https://github.com/bumblev95/bumblev95.github.io/blob/3752b2b5e9029a9b4665e288dae5d6ae306a3d94/wes/net27/board.js">개정 전 국가별 기록</a> · <a href="wes/net27/model.json">모의 입력</a> · <a href="wes/net27/run.py">실행 코드</a> · <a href="wes/net27/results.json">실행 결과</a> · <a href="https://github.com/bumblev95/bumblev95.github.io/blob/3bf8901ad57f689681c521a61bef1bdb1e130cb9/world-event-simulator.html">이전 39건 원본</a></p></details>
+</section><script src="wes/net27/board.js?v=paths1229"></script>
 <details id="past27"><summary>지난 기록 · 이전 예측 43건과 국가별 관찰 기록</summary><div id="months" aria-label="월 선택"></div>
 <div id="switch"><div><div id="edition">세계 사건 달력</div><div class="turns"><button id="prev" aria-label="이전 달">‹</button><h2 id="monthName">2027년 1월</h2><button id="next" aria-label="다음 달">›</button></div></div></div>
 <div id="book" class="solo"><div id="outlook" aria-live="polite">이달의 전망을 불러오고 있어요.</div></div>
