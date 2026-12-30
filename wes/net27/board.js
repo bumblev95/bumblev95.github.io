@@ -17,8 +17,45 @@ let i=-1,m=0
 names.forEach((n,k)=>select.add(new Option(n,k)))
 const rotate=globe(names,k=>show(k,m,true))
 const sign=v=>(v>0?'+':'')+v.toFixed(1)+'%p'
+const editions=[
+['귀국길은 열리고, 바닷길은 좁아질까','쿠바 해안의 여객기와 컨테이너선','0쿠바 임시 귀국편','2외국 상선 억류','3국경 통제 결의안'],
+['연료비가 흔드는 국경과 일터','야간 검문소의 화물차와 가스 운반선','0야간 통행 제한','1운송노조 파업','2LNG 입찰 취소'],
+['지프니 한 대에서 AI 서버까지','필리핀 지프니와 자동차 부품, 반도체','1지프니 연료비 지원','2자동차 부품 관세','3서버 메모리 출하 보류'],
+['전력과 구조선, 국경을 넘는 요청','정유 시설과 해안의 송전탑, 구조선','0정유 노동자 파업','1해상 구조 책임 공방','3긴급 전력 수입'],
+['공장과 국경에서 바뀌는 시간표','전기차 조립 로봇과 원단, 화물차','1전기차 공장 특근 중단','2의류 항공 운송','3트럭기사 입국증'],
+['목소리와 여권, 신원을 묻는 순간','음성 파형이 뜬 전화기와 여권, 입항 대기 선박','0AI 음성 사기 대응','2증인 긴급 여권','3입항 정보 공유'],
+['빵 한 덩이와 선원의 선택','밀 이삭과 빵 너머로 보이는 무역항','1빵 도매가 인상','2선원의 승선 거부권','3긴급 부품 공수'],
+['논에서 시장으로, 원단에서 옷으로','계단식 논과 버스, 붉은 원단과 재봉틀','1쌀 매입가 인상','2국경 버스 노선 이전','3모로코 의류 생산'],
+['철길과 바닷길의 변수','해안을 달리는 고속철과 자동차 운반선','3고속철 예매 중단','1중고차 관세 재심의','2민간 선박 안전'],
+['화물의 행선지, 수익의 행방','항만 크레인과 촬영 중인 영상 제작자','2중국발 화물 우회','3창작자 수익 배분','0대피 보상 조사'],
+['자동차 공장과 석탄항의 투자 갈림길','자동차 조립 설비와 석탄 터미널','0공동 검사 장비 발주','1자동차 관세 추징','2석탄항 확장 보류'],
+['하늘로 가는 서버, 바다를 보는 눈','화물기와 서버, 야간 항로를 지나는 유조선','2서버 항공 운임','1상선 관제소 개설','3경유 긴급 매입']
+]
+function cover(){
+ const [title,alt,...links]=editions[m],num=String(m+1).padStart(2,'0')
+ const art=$('coverArt')
+ if(art.dataset.month!==num){
+  art.dataset.month=num
+  art.innerHTML='<img fetchpriority="high" src="wes/net27/art/'+num+'.webp" alt="'+alt+'"><figcaption><span>2027 · '+(m+1)+'월 세계 전망</span><strong>'+title+'</strong></figcaption>'
+ }
+ $('highlights').innerHTML=links.map(s=>{
+  const a=+s[0],x=world[m][a]
+  return '<button data-story="'+a+'" aria-label="세계판 '+names[x[0]]+' '+s.slice(1)+' 열기"><span>'+names[x[0]]+' ↗</span>'+s.slice(1)+'</button>'
+ }).join('')
+}
+$('highlights').onclick=e=>{
+ const btn=e.target.closest('[data-story]')
+ if(!btn)return
+ const n=+btn.dataset.story
+ if(i!==-1)show(-1,m)
+ const story=box.querySelectorAll('.fstory')[n]
+ story.open=true
+ story.querySelector('summary').focus({preventScroll:true})
+ story.scrollIntoView({block:'start'})
+}
+
 function show(k,j,scroll=false,save=true){
- i=k;m=(j+12)%12;select.value=i;rotate(i)
+ i=k;m=(j+12)%12;select.value=i;rotate(i);cover()
  const region=i<0?'전 세계':names[i],year=i<0?world:local[i]
  if(save)history.replaceState(null,'','#'+(codes[i]||'world')+'-'+String(m+1).padStart(2,'0'))
  nav.innerHTML=year.map((_,n)=>'<button data-m="'+n+'" aria-pressed="'+(n===m)+'">'+(n+1)+'월</button>').join('')

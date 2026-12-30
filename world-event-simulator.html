@@ -118,8 +118,39 @@
 #forecast27 .fmore>button{padding:10px 0}
 #country{padding:9px 12px;border-radius:9px;color:#124345;background:#fffdf7;border:1px solid #54867e;min-width:140px;font:inherit;font-size:16px}#discovery{margin:12px 0}#forecast27 .fmore button{color:#ffda85;text-decoration:underline}#forecast27 .fmore a{color:#ffda85}#forecast27 .fp{font-size:18px}#countryline{display:flex;justify-content:space-between;align-items:center;margin:14px 0;gap:6px}#countryline button{border-bottom:1px solid}#forecast27 .fstory summary{cursor:pointer}#forecast27 small{line-height:1.5}</style>
 <div class="fmeta"><span>2027　/　세계 사건 전망</span><span>2026.12.29 작성 · 3천만 회</span></div>
-<div id="countryline"><select id="country" aria-label="지구본 국가"><option value="-1">전 세계</option></select><button id="maplink">지구본으로 선택 ↓</button></div>
-<div id="fnav" aria-label="2027 월 선택"></div><div id="legend27"><b class="l0">관찰 40% 미만</b><b class="l1">주의 40% 이상</b><b class="l2">경계 60% 이상</b><span>분야 신호 비율 · 개별 사건 확률과 다릅니다</span></div>
+<style>#mast{border-bottom:2px solid #123f41}
+#mast i{color:#bb4829}
+#forecast27 .fmeta{font-size:12px;letter-spacing:.04em}
+#forecast27 #fnav{border:0;background:#e7e6da;border-radius:12px;padding:5px;gap:2px}
+#forecast27 #fnav button{font-size:15px;min-height:36px}
+#forecast27 #fnav button[aria-pressed=true]{background:#b94122;color:white}
+#cover27{margin:14px 0 20px;background:#fffdf5;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px #16393812,0 0 0 1px #1f494523}
+#coverArt{margin:0;position:relative;background:#103c40;isolation:isolate}
+#coverArt img{width:100%;aspect-ratio:3.1;display:block;object-fit:cover}
+#coverArt figcaption{background:linear-gradient(transparent,#031e2799 45%,#031e27ed);position:absolute;inset:auto 0 0;padding:7% 3% 2.3%;color:#fffdf1}
+#coverArt span{display:block;color:#ffda89;font-weight:800;font-size:clamp(13px,1.4vw,17px);letter-spacing:.08em}
+#coverArt strong{display:block;font-size:clamp(22px,3.3vw,46px);line-height:1.22;letter-spacing:-.05em;margin-top:5px;word-break:keep-all}
+#highlights{display:grid;grid-template-columns:repeat(3,1fr);padding:16px 0}
+#highlights button{padding:1px clamp(12px,2.5vw,36px);text-align:left;color:#103e40;font-size:clamp(15px,1.6vw,20px);font-weight:750;letter-spacing:-.03em;line-height:1.4;word-break:keep-all;border-radius:0}
+#highlights button+button{border-left:1px solid #16393835}
+#highlights span{display:block;color:#a63f22;font-size:13px;margin-bottom:3px}
+#highlights button:hover{text-decoration:underline;text-underline-offset:4px}
+#forecast27 .fstory{scroll-margin-top:14px}
+#forecast27 .fstory[open]>.fmore{border-left:2px solid #ffca71;padding-left:15px;margin-bottom:22px}
+#forecast27 .fstory[open]>summary strong{color:#ffda92}
+#countryline{scroll-margin-top:12px}
+@media(max-width:720px){
+#coverArt img{aspect-ratio:2.45}
+#coverArt figcaption{position:relative;background:linear-gradient(transparent,#082e34 40%);padding:46px 15px 16px;margin-top:-51px}
+#coverArt strong{font-size:clamp(18px,5vw,26px)}
+#highlights{padding:12px 0}
+#highlights button{font-size:14px;padding:0 9px;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-start}
+#highlights span{font-size:12px}
+#forecast27 #fnav button{font-size:14px}
+#forecast27 .fmeta{letter-spacing:0;font-size:11px}
+}
+</style><div id="fnav" aria-label="2027 월 선택"></div><div id="cover27"><figure id="coverArt"></figure><div id="highlights" aria-label="세계판 주요 전망"></div></div><div id="countryline"><select id="country" aria-label="지구본 국가"><option value="-1">전 세계</option></select><button id="maplink">지구본으로 선택 ↓</button></div>
+<div id="legend27"><b class="l0">관찰 40% 미만</b><b class="l1">주의 40% 이상</b><b class="l2">경계 60% 이상</b><span>분야 신호 비율 · 개별 사건 확률과 다릅니다</span></div>
 <div class="fmonth" aria-live="polite"></div>
 <p class="fnote">해당 국가와 분야의 보도 신호가 평소 상위 35%에 든 모의 경로의 비율입니다. 카드를 누르면 기사 원문과 예상한 1~3차 반응, 후속 조건을 볼 수 있습니다. 같은 주제가 다시 나와도 사건이 그때까지 이어진다는 뜻은 아닙니다.</p>
 <div id="discovery"><div class="map"><canvas id="globe" aria-label="국가를 선택하는 지구본"></canvas></div><div><h2>다른 나라의 이번 달</h2><p>지구본을 돌려 주황색 점을 눌러 보세요.</p><button id="everywhere">전 세계 보기</button></div></div>
@@ -131,7 +162,7 @@
 <p>이번에는 기존 3천만 경로의 분야 신호를 다시 분석했습니다. 1월부터 신호가 높은 경로에서 처음으로 기준 아래로 떨어지기 전까지의 기간을 12개월 안에서 셌습니다. 중간에 신호가 사라졌다가 다시 나타나면 별개로 봅니다. 보도 신호만으로 전쟁이 끝나는 날을 추정할 수는 없습니다.</p>
 <p>캐나다 외 29개국은 나라별로 15~16개 쟁점을 다룹니다. 같은 쟁점은 최대 3회로 제한하고 석 달 간격으로 세 번 반복되는 배치를 제외했습니다. 캐나다는 14개 쟁점과 월별 대표 전망을 유지했습니다. 모든 나라에서 같은 쟁점은 최소 두 달을 건너뜁니다. 여러 달에 등장해도 사건이 그동안 지속된다는 뜻은 아닙니다. 세계판 48건은 국가판에서 중복 없이 고른 전망입니다. 구체적인 사건과 월은 가설이며 적중률은 아직 검증 전입니다.</p>
 <p><a href="https://data.gdeltproject.org/events/index.html">GDELT 원자료</a> · <a href="https://github.com/bumblev95/bumblev95.github.io/blob/3e661992619a767e16ad099870217a7efba8d139/wes/net27/board.js">개정 전 국가별 기록</a> · <a href="wes/net27/model.json">모의 입력</a> · <a href="wes/net27/run.py">실행 코드</a> · <a href="wes/net27/results.json">실행 결과</a> · <a href="https://github.com/bumblev95/bumblev95.github.io/blob/3bf8901ad57f689681c521a61bef1bdb1e130cb9/world-event-simulator.html">이전 39건 원본</a></p></details>
-</section><script src="wes/net27/board.js?v=cross1229c"></script>
+</section><script src="wes/net27/board.js?v=covers27a"></script>
 <details id="past27"><summary>지난 기록 · 이전 예측 43건과 국가별 관찰 기록</summary><div id="months" aria-label="월 선택"></div>
 <div id="switch"><div><div id="edition">세계 사건 달력</div><div class="turns"><button id="prev" aria-label="이전 달">‹</button><h2 id="monthName">2027년 1월</h2><button id="next" aria-label="다음 달">›</button></div></div></div>
 <div id="book" class="solo"><div id="outlook" aria-live="polite">이달의 전망을 불러오고 있어요.</div></div>
