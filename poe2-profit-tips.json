@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "proj2",
@@ -565,6 +565,24 @@
       "patch": "0.4",
       "evidence": "Archive",
       "window": "Inferred from post era"
+    },
+    {
+      "id": "ragehelm-putrefaction",
+      "slot": "Helmet",
+      "title": "Rage helmets · Omen of Putrefaction batch",
+      "url": "https://www.reddit.com/r/PathOfExile2/comments/1yy17fc/text_guide_12_min_video_why_i_think_people_have/",
+      "period": "2026-12",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.1",
+      "window": "1.0.1 report",
+      "evidence": "Profit",
+      "note": "Reddit author posted on 2026-12-31. In the prior six-helmet batch, two finished helmets were actually sold for 7 div and 3 div. The post does not disclose that batch's total input cost, so this is a Profit record with no ROI or cost field. The newer 12-helmet batch cost about 5–6 div, but its three remaining helmets were only priced at 24 div and had not sold, so that batch is excluded from sales and ROI. The author describes 2-socket Rage helmets and Omen of Putrefaction, but exact mod rolls and failed-item recovery were not itemized.",
+      "steps": [
+        "Search for 2-socket Rage helmets with strong existing suffixes and one or two open prefixes. Verify the finished-market spread first.",
+        "Use Omen of Putrefaction only when the target prefix pool and current material price leave room after the purchase price.",
+        "Finish one prefix at a time with the compatible exalt or alloy route. Stop on a saleable result instead of forcing every helmet.",
+        "List failed but useful helmets separately and record actual receipts. Do not count asking prices or the unsold 24-div estimate as sales."
+      ]
     }
   ],
   "currentLeague": "Conquerors of Wraeclast",
