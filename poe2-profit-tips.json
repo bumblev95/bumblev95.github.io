@@ -574,7 +574,7 @@
       "period": "2026-12",
       "league": "Conquerors of Wraeclast",
       "patch": "1.0.1",
-      "window": "1.0.1 report",
+      "window": "1.0.1 Hotfix 9 report",
       "evidence": "Profit",
       "note": "Reddit author posted on 2026-12-31 and edited the results with actual sales. The method used 2-socket Rage helmets, Vorana's Carnage, Omen of Putrefaction and a preserved rib. The detailed per-helmet input was about 6.5 Chaos: 2c base, 2c quality, 2c augment, 1/3c omen and 1/4c rib. The post identifies actual sold results of 16 div and 6 div from the current set, plus 7 div and 3 div from the previous batch. It says 18 helmets total, but also gives a separate rounded 5–6 div figure for the newer 12-helmet batch. Because the batch boundary and total-cost figures conflict, this remains Profit with no ROI, cost, sales or Batch fields. The 24-div figure for three helmets was an asking total before sale and is excluded. Failed helmets were discarded rather than assigned recovery value, so losses and resale recovery are incomplete.",
       "steps": [
