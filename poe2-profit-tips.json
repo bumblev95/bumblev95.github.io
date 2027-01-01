@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "id": "proj2",
@@ -576,15 +576,16 @@
       "patch": "1.0.1",
       "window": "1.0.1 report",
       "evidence": "Profit",
-      "note": "Reddit author posted on 2026-12-31. In the prior six-helmet batch, two finished helmets were actually sold for 7 div and 3 div. The post does not disclose that batch's total input cost, so this is a Profit record with no ROI or cost field. The newer 12-helmet batch cost about 5–6 div, but its three remaining helmets were only priced at 24 div and had not sold, so that batch is excluded from sales and ROI. The author describes 2-socket Rage helmets and Omen of Putrefaction, but exact mod rolls and failed-item recovery were not itemized.",
+      "note": "Reddit author posted on 2026-12-31 and edited the results with actual sales. The method used 2-socket Rage helmets, Vorana's Carnage, Omen of Putrefaction and a preserved rib. The detailed per-helmet input was about 6.5 Chaos: 2c base, 2c quality, 2c augment, 1/3c omen and 1/4c rib. The post identifies actual sold results of 16 div and 6 div from the current set, plus 7 div and 3 div from the previous batch. It says 18 helmets total, but also gives a separate rounded 5–6 div figure for the newer 12-helmet batch. Because the batch boundary and total-cost figures conflict, this remains Profit with no ROI, cost, sales or Batch fields. The 24-div figure for three helmets was an asking total before sale and is excluded. Failed helmets were discarded rather than assigned recovery value, so losses and resale recovery are incomplete.",
       "steps": [
-        "Search for 2-socket Rage helmets with strong existing suffixes and one or two open prefixes. Verify the finished-market spread first.",
-        "Use Omen of Putrefaction only when the target prefix pool and current material price leave room after the purchase price.",
-        "Finish one prefix at a time with the compatible exalt or alloy route. Stop on a saleable result instead of forcing every helmet.",
-        "List failed but useful helmets separately and record actual receipts. Do not count asking prices or the unsold 24-div estimate as sales."
+        "Buy only cheap 2-socket Rage helmets with a strong base. The source used Paragon Greathelm at about 2 Chaos rather than the 11-Chaos best base.",
+        "Raise quality before corruption, then make the helmet rare. Check whether the rare roll is already saleable before using the league mechanic.",
+        "Socket Vorana's Carnage when needed, activate Omen of Putrefaction and use the preserved rib. Reveal the Well of Souls choices.",
+        "Keep only helmets with max Rage plus a second buyer stat such as armour applying to elemental damage, high armour, life, resistance, rarity or crit.",
+        "Price each result against current listings and count only completed sales. Treat duds as losses unless they are later sold and record the recovered amount separately."
       ]
     }
   ],
   "currentLeague": "Conquerors of Wraeclast",
-  "currentPatch": "1.0.1"
+  "currentPatch": "1.0.1 Hotfix 9"
 }
