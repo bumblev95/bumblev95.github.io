@@ -149,10 +149,27 @@
 #forecast27 #fnav button{font-size:14px}
 #forecast27 .fmeta{letter-spacing:0;font-size:11px}
 }
-</style><div id="fnav" aria-label="2027 월 선택"></div><div id="cover27"><figure id="coverArt"></figure><div id="highlights" aria-label="세계판 주요 전망"></div></div><div id="countryline"><select id="country" aria-label="지구본 국가"><option value="-1">전 세계</option></select><button id="maplink">지구본으로 선택 ↓</button></div>
+</style><div id="fnav" aria-label="2027 월 선택"></div><div id="cover27"><figure id="coverArt"></figure><div id="highlights" aria-label="세계판 주요 전망"></div></div><button type="button" id="annualLink" aria-controls="annual27">2027년 세계 대형 사고 시나리오 3선 <span>보기 ↓</span></button><div id="countryline"><select id="country" aria-label="지구본 국가"><option value="-1">전 세계</option></select><button id="maplink">지구본으로 선택 ↓</button></div>
 <div id="legend27"><b class="l0">관찰 40% 미만</b><b class="l1">주의 40% 이상</b><b class="l2">경계 60% 이상</b><span>분야 신호 비율 · 개별 사건 확률과 다릅니다</span></div>
 <div class="fmonth" aria-live="polite"></div>
 <p class="fnote">해당 국가와 분야의 보도 신호가 평소 상위 35%에 든 모의 경로의 비율입니다. 카드를 누르면 기사 원문과 예상한 1~3차 반응, 후속 조건을 볼 수 있습니다. 같은 주제가 다시 나와도 사건이 그때까지 이어진다는 뜻은 아닙니다.</p>
+<style>
+#annualLink{display:flex;justify-content:space-between;width:100%;font:inherit;font-weight:750;color:#91371f;background:#f8e7d5;border-radius:10px;padding:12px 16px;align-items:center;text-align:left}
+#annual27{margin:26px 0;scroll-margin-top:14px;border-block:2px solid #174644;padding:20px 0;word-break:keep-all}
+#annual27 h2{font-size:clamp(22px,3vw,33px);letter-spacing:-.045em;margin:0}
+#annual27 p{font-size:15px;line-height:1.65;margin:8px 0 16px}
+#annual27>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#annual27 article{padding:19px;border-radius:13px;background:#fffdf6;border:1px solid #d7d5c6}
+#annual27 article b{font-size:14px;color:#a13b1f}
+#annual27 h3{font-size:21px;line-height:1.38;letter-spacing:-.035em;margin:9px 0}
+#annual27 article small{display:block;font-size:14px;line-height:1.55;padding:9px 0;border-top:1px solid #ddd9c9}
+#annual27 a{font-size:13px;text-decoration:underline;color:#17564e}
+@media(max-width:840px){#annual27>div{grid-template-columns:1fr}#annualLink{font-size:14px}}
+</style>
+<section id="annual27" tabindex="-1" aria-labelledby="annualTitle"><h2 id="annualTitle">2027년 세계 대형 사고 시나리오 3선</h2>
+<p>한 번의 사고가 여러 나라로 번질 때 피해가 큰 사례를 골랐습니다. 발생 시기와 확률은 미정입니다. 아래 기준은 연말에 실제 사건과 대조하기 위해 정했습니다. 출처는 위험 배경을 설명하며, 세 시나리오는 기존 3천만 회 모의실험과 별도로 작성했습니다.</p>
+<div><article><b>01　/　호르무즈 해협</b><h3>유조선 충돌과 대형 해상 화재</h3><p>충돌한 유조선에서 불이 나면서 주변 선박이 대기한다. 한국과 일본 정유사가 원유를 제때 받지 못해 다른 산지의 물량을 긴급 구매할 수 있다.</p><small><strong>확인할 신호</strong>　통항 제한 공지와 유조선 대기 시간</small><small><strong>발생 판정 기준</strong>　대형 유조선 화재로 해협 양방향 통항이 24시간 이상 중단</small><a href="https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/" target="_blank" rel="noopener noreferrer">미국 에너지정보청 · 원유 수송로 ↗</a></article><article><b>02　/　남유럽</b><h3>국경을 넘는 광역 정전</h3><p>전압이 불안정해지고 발전기가 잇따라 멈춘다. 스페인과 포르투갈에서 열차가 멈추고 통신 기지국의 예비 전력이 소진되면서 결제 장애까지 번질 수 있다.</p><small><strong>확인할 신호</strong>　송전망 운영사의 전압 경보와 발전기 동시 이탈 보고</small><small><strong>발생 판정 기준</strong>　같은 전력망 사고로 두 나라에서 합계 100만 가구 이상이 3시간 이상 정전</small><a href="https://www.entsoe.eu/news/2026/03/20/entso-e-publishes-expert-panel-final-report-on-28-april-2025-blackout-in-spain-and-portugal/" target="_blank" rel="noopener noreferrer">유럽 송전망 운영자 협회 · 2025년 정전 조사 ↗</a></article><article><b>03　/　동아시아 해역</b><h3>해저 케이블 동시 단선으로 국제 통신 마비</h3><p>해저 산사태로 여러 통신선이 함께 끊긴다. 대만과 필리핀의 해외 연결이 우회망에 몰리면서 국제 송금과 항만 통관이 지연될 수 있다.</p><small><strong>확인할 신호</strong>　통신사별 국제망 장애 공지와 우회망 지연 시간</small><small><strong>발생 판정 기준</strong>　해저 케이블 2개 이상이 끊겨 두 나라 이상에서 국제 통신 장애가 24시간 이상 지속</small><a href="https://www.itu.int/en/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx" target="_blank" rel="noopener noreferrer">국제전기통신연합 · 해저 케이블 위험 ↗</a></article></div></section>
+<script>document.getElementById('annualLink').onclick=()=>{const a=document.getElementById('annual27');a.focus({preventScroll:true});a.scrollIntoView({block:'start'})}</script>
 <div id="discovery"><div class="map"><canvas id="globe" aria-label="국가를 선택하는 지구본"></canvas></div><div><h2>다른 나라의 이번 달</h2><p>지구본을 돌려 주황색 점을 눌러 보세요.</p><button id="everywhere">전 세계 보기</button></div></div>
 <details id="yearlist"><summary>선택 지역의 열두 달 한눈에 보기</summary><div></div></details>
 <details id="about27"><summary>어떻게 계산했나요? · 자료와 실행 기록</summary>
