@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "id": "proj2",
@@ -584,6 +584,52 @@
         "Keep only helmets with max Rage plus a second buyer stat such as armour applying to elemental damage, high armour, life, resistance, rarity or crit.",
         "Price each result against current listings and count only completed sales. Treat duds as losses unless they are later sold and record the recovered amount separately."
       ]
+    },
+    {
+      "id": "focus-live3",
+      "slot": "Focus",
+      "title": "Tasalian Focus · live craft #3",
+      "url": "https://www.youtube.com/watch?v=yxB_JMRwzoc",
+      "period": "2027-01",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.1",
+      "window": "1.0.1 Hotfix 9 report",
+      "evidence": "Batch",
+      "note": "ChibaTTV's live-craft compilation was published on 2027-01-01. The Focus started from a 6-div base and was crafted into 476 Energy Shield, +1 Spell Skills, Critical, Curse Activation and Cast Speed. The video reports approximately 150 div spent and an actual 290 div sale on 2026-12-31, about 140 div profit. Expenditure was measured from stash before and after, deducting what remained. The video does not itemise separate failed Focus attempts, so the reported amount is approximate but includes the measured spend for this craft. The companion Sceptre was a separate craft in the same video batch and is not combined into this item's ROI.",
+      "steps": [
+        "Start with a Tasalian Focus base only after comparing the 6-div purchase price with completed Focus sales.",
+        "Build the +1 Spell Skills, Energy Shield, Critical, Curse Activation and Cast Speed package while checking the remaining suffix and prefix pools.",
+        "Track every omen, exalt, chaos, desecration and base from stash before and after the craft. Keep remaining currency out of the spend total.",
+        "Stop when the Focus reaches the buyer threshold. Compare against completed sales, then list it and record the paid receipt.",
+        "Do not transfer the companion Sceptre's loss into this Focus result."
+      ],
+      "cost": 150,
+      "sales": 290,
+      "lossesIncluded": true,
+      "approx": true
+    },
+    {
+      "id": "minion-sceptre-live3",
+      "slot": "Sceptre",
+      "title": "Chronal Sceptre · minion live craft #3",
+      "url": "https://www.youtube.com/watch?v=yxB_JMRwzoc",
+      "period": "2027-01",
+      "league": "Conquerors of Wraeclast",
+      "patch": "1.0.1",
+      "window": "1.0.1 Hotfix 9 report",
+      "evidence": "Batch",
+      "note": "ChibaTTV's live-craft compilation was published on 2027-01-01. The Chronal Sceptre used about 1,430 Chaos in its first stage, followed by Whittling, Perfect Chaos, Desecrate and Omen of Light. The video reports approximately 710 div spent and an actual 530 div sale on 2027-01-01, about 180 div loss. Expenditure was measured from stash before and after, deducting what remained. The 710-div figure includes the craft's measured spend, but separate failed attempts and resale recovery are not itemised. The same video reports 860 div spent and 820 div returned across both items, which reconciles with the Focus and Sceptre figures within rounding.",
+      "steps": [
+        "Price a Chronal Sceptre base and the finished minion market before starting. Do not assume the +1 or minion demand will cover a large craft.",
+        "Record the first-stage Chaos spend and every later Whittling, Perfect Chaos, Desecrate and Omen of Light use.",
+        "Check each revealed modifier against the minion buyer threshold. Stop at a saleable breakpoint instead of forcing a perfect suffix.",
+        "Measure the final stash delta after deducting currency and materials that remain. List the completed Sceptre and record the paid sale.",
+        "Use the 530-div receipt as a loss result and keep it separate from the Focus's 290-div sale."
+      ],
+      "cost": 710,
+      "sales": 530,
+      "lossesIncluded": true,
+      "approx": true
     }
   ],
   "currentLeague": "Conquerors of Wraeclast",
